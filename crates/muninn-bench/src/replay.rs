@@ -11,7 +11,7 @@
 //!   hook of the `muninn` binary. Counted: returned blocks by label, and what they cost.
 //!
 //! The counts carry the names the experiment's own scripts give them (`a_extract.py`,
-//! `c_delivery.py` in `ilien-dev/muninn-experiments`), so a fixture built from that
+//! `c_delivery.py` in `illien-dev/muninn-experiments`), so a fixture built from that
 //! experiment's private sets reproduces its figures. The fixtures in this repository are
 //! invented and small. Nothing here is part of the `muninn` binary or of a hook.
 

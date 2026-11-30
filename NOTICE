@@ -1,6 +1,6 @@
 Muninn
-Copyright (C) 2026 ilien <code@ilien.dev>
-https://github.com/ilien-dev/muninn
+Copyright (C) 2026 illien <code@illien.dev>
+https://github.com/illien-dev/muninn
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU Affero General Public License, version 3 only, as
@@ -22,7 +22,7 @@ it. Under section 7, they may not be removed.
 1. Attribution (section 7(b)). You must preserve the following notice,
    unaltered, in every copy and every modified version you convey:
 
-       Based on Muninn by ilien - https://github.com/ilien-dev/muninn
+       Based on Muninn by illien - https://github.com/illien-dev/muninn
 
    Keep it in this NOTICE file, or in a file of equal prominence in the root
    of the source tree. If the program or a modified version displays
@@ -33,7 +33,7 @@ it. Under section 7, they may not be removed.
 
 2. Marking of modified versions (section 7(c)). A modified version must be
    marked as changed from the original, and must not be presented as the
-   original Muninn or as a version published by ilien.
+   original Muninn or as a version published by illien.
 
 These terms add no restriction on who may run, host, sell or distribute the
 program. Anyone may do so, commercially or not, provided they follow the

@@ -1,5 +1,5 @@
 //! Every tracked path must fit Windows' 260-character MAX_PATH once Claude Code clones the
-//! repository under `C:\Users\<name>\.claude\plugins\marketplaces\ilien-dev-muninn..clone\`
+//! repository under `C:\Users\<name>\.claude\plugins\marketplaces\illien-dev-muninn..clone\`
 //! (about 70 characters, more with a longer user name). Git for Windows does not enable
 //! `core.longpaths` by default, so one longer path fails the whole marketplace checkout.
 

@@ -1746,7 +1746,7 @@ mod tests {
                 ),
                 turn(
                     1,
-                    "Nunca uses pkill en Bash. Siempre commitea como code@ilien.dev.",
+                    "Nunca uses pkill en Bash. Siempre commitea como code@illien.dev.",
                 ),
                 turn(2, "¿Debe el hook abrir la base en solo lectura?"),
                 turn(3, "Veo que dice que treesitter sera parte de la version 1.1 a pesar de que te dije que tiene que ser parte del MVP"),
