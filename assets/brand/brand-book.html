@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<meta name="generator" content="kothar · https://github.com/ilien-dev/kothar">
+<title>Muninn · Brand book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&amp;family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=block" rel="stylesheet">
+<style>
+/* ── Brand tokens: the only block that changes per brand ─────────────── */
+:root{
+  --brand:#A63A24;
+  --brand-light:#D2654C;
+  --on-brand:#EEEAE1;
+  --brand-dark:#A63A24;
+  --ink:#16171A;
+  --paper:#EEEAE1;
+  --grey:#E8E8E6;
+  --font-name:'Chakra Petch',sans-serif;
+  --font-name-weight:700;
+  --font-name-tracking:-.01em;
+  --accent:var(--brand);    /* fills data-ink="accent" parts: style="fill:var(--accent,currentColor)" */
+  --font-display:'Inter Tight',sans-serif;  /* report headings: keep, or use the brand display face */
+  --font-text:'Inter',sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+/* ── Report chrome: keep ──────────────────────────────────────────────── */
+:root{--muted:#5f5f5f;--line:#e3e3df;--desk:#D6D6D1}
+*{box-sizing:border-box}
+html{background:var(--desk)}
+body{margin:0;font-family:var(--font-text);color:var(--ink);-webkit-font-smoothing:antialiased}
+.deck{width:1120px;margin:40px auto;display:flex;flex-direction:column;gap:24px}
+.s{width:1120px;height:630px;flex:none;background:#fff;position:relative;padding:40px 56px 56px;overflow:hidden;display:flex;flex-direction:column}
+.hd{display:flex;justify-content:space-between;font:500 11px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:2px solid var(--ink);padding-top:10px;margin-bottom:32px}
+.ft{position:absolute;left:56px;right:56px;bottom:20px;display:flex;justify-content:space-between;font:400 10px/1 var(--font-mono);color:var(--muted)}
+.h{font:600 40px/1.04 var(--font-display);letter-spacing:-.03em;margin:0}
+.k{font:500 11px/1.3 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.p{font:400 14px/1.55 var(--font-text);margin:0;color:#2a2a2a}
+.wm{font-family:var(--font-name);font-weight:var(--font-name-weight);letter-spacing:var(--font-name-tracking);line-height:.8}
+.brand{background:var(--brand);color:var(--on-brand)}
+.ink{background:var(--ink);color:var(--paper)}
+.paper{background:var(--paper)}
+.tile{display:flex;align-items:center;justify-content:center}
+.box{border:1px solid var(--line);position:relative;overflow:hidden}
+.cap{font:500 10px/1.2 var(--font-mono);color:var(--muted);margin-top:8px;letter-spacing:.04em}
+.bar{display:block;height:6px;border-radius:3px;background:#e6e6e2}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;flex:1}
+.mk{display:block;flex:none;fill:currentColor}
+.guide{fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:4 4;opacity:.55}
+.sheet{background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.12);display:flex;flex-direction:column}
+.colo{width:1120px;margin:0 auto 48px;padding:28px 56px;display:flex;align-items:center;gap:18px;border-top:1px solid #9a9a95;color:#3a3a3a}
+.colo a{color:var(--ink);text-decoration:none;border-bottom:1px solid #9a9a95;font:500 12px/1 var(--font-mono)}
+.colo a:hover{border-bottom-color:var(--ink)}
+@media print{
+  @page{size:1120px 630px;margin:0}
+  html{background:none}
+  .deck{margin:0;gap:0}
+  .s{break-after:page}
+  .s:last-of-type{break-after:auto}
+  .colo{display:none}
+  .credit{display:inline}
+}
+.credit{display:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 256 256"><path fill-rule="evenodd" d="M240 77L198 51L176 37L150 47L124 81L60 151L16 185L30 201L100 171L150 165L176 131L186 107L174 103L190 93L180 88L198 81ZM182 52L189 59L182 66L175 59ZM146 97L151 101L116 139L111 135Z"/><path fill-rule="evenodd" d="M128 167h8v34h-8zM146 165h8v32h-8z"/><path fill-rule="evenodd" d="M36 211L236 181V193L36 223ZM178 192h4v7h-4zM192 190h4v7h-4zM206 188h4v7h-4z"/></symbol>
+<symbol id="mark-small" viewBox="0 0 256 256"><path fill-rule="evenodd" d="M244 77L198 47L176 33L148 43L120 79L56 149L10 185L28 205L100 175L150 169L180 131L196 85ZM178 51L190 63L178 75L166 63Z"/><path fill-rule="evenodd" d="M124 169h14v30h-14z"/><path fill-rule="evenodd" d="M30 207L240 173V193L30 227Z"/></symbol>
+</defs></svg>
+<main class="deck">
+
+<!-- page: cover -->
+<section class="s" style="padding:0;flex-direction:row">
+<div style="flex:1;padding:40px 56px;display:flex;flex-direction:column;justify-content:space-between">
+<div class="k">Brand book · v1.0 · 29.11.2026</div>
+<div>
+<div class="wm" style="font-size:168px">Muninn</div>
+<p class="p" style="font-size:20px;margin-top:28px;max-width:460px">A memory for Claude Code and Codex that keeps up when you change your mind.</p>
+</div>
+<div class="k" style="margin:0">ilien-dev/muninn · Final round</div>
+</div>
+<div class="brand tile" style="width:460px;flex:none"><svg class="mk" viewBox="0 0 256 256" style="width:300px;height:300px;color:var(--brand);color:var(--paper)" aria-hidden="true"><use href="#mark"/></svg></div>
+</section>
+
+<!-- page: brief -->
+<section class="s">
+<div class="hd"><span>01 · The brief</span><span>What it is and how it should feel</span></div>
+<div class="g12">
+<div style="grid-column:span 5;display:flex;flex-direction:column;gap:18px">
+<h2 class="h" style="font-size:34px">A local memory that puts old decisions away.</h2>
+<p class="p">Muninn remembers what a project decided and, when a decision changes, retires the old one so Claude Code or Codex only sees what is true now. One Rust binary, SQLite, no cloud.</p>
+<div><div class="k">Adjectives</div><p class="p" style="font-weight:600">Nordic · Carved · Precise · Quiet · Trustworthy</p></div>
+<div><div class="k">What the old logo missed</div><p class="p">It read as stock clipart, fell apart at favicon size, and said nothing about memory.</p></div>
+<div><div class="k">Avoid</div><p class="p">Brains, chips, database cylinders, nodes, sparkles, a raven head in a ring, Viking helmets, compass staves, knotwork.</p></div>
+</div>
+<div style="grid-column:7 / span 6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px">
+<figure class="ink tile" style="margin:0;flex-direction:column;gap:12px;padding:18px"><span style="font:700 44px/1 serif;color:#EEEAE1;letter-spacing:.1em">ᛗᚢᚾᛁᚾᚾ</span><figcaption class="cap" style="color:#bdbdbd;text-align:center">Elder Futhark: straight staves and diagonals. Taken: the geometry.</figcaption></figure>
+<figure class="brand tile" style="margin:0;flex-direction:column;padding:18px"><figcaption class="cap" style="color:var(--on-brand);text-align:center">Runestones: memory carved to last, painted with red ochre. Taken: the colour and the idea of a record.</figcaption></figure>
+<figure class="paper tile" style="margin:0;flex-direction:column;gap:12px;padding:18px"><span style="font:700 44px/1 serif;letter-spacing:.2em">ᛁᛁᛁ</span><figcaption class="cap" style="text-align:center">Rune sticks (rúnakefli): notches cut in wood to keep a record. Taken: the perch.</figcaption></figure>
+<figure class="paper tile" style="margin:0;padding:18px"><figcaption class="cap" style="text-align:center">Muninn, Odin’s raven of memory, flies out each day and comes back to report. Taken: the raven. Left: the clipart.</figcaption></figure>
+</div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>02</span></div>
+</section>
+
+<!-- page: idea -->
+<section class="s">
+<div class="hd"><span>02 · The idea</span><span>Rune raven</span></div>
+<div class="g12">
+<div class="paper tile" style="grid-column:span 6">
+<svg class="mk" viewBox="0 0 256 256" style="width:400px;height:400px" aria-hidden="true"><use href="#mark"/>
+<line class="guide" x1="124" y1="81" x2="16" y2="200"/><line class="guide" x1="150" y1="165" x2="196" y2="105"/>
+<line class="guide" x1="0" y1="217" x2="256" y2="179"/><line class="guide" x1="128" y1="20" x2="128" y2="236"/>
+<line class="guide" x1="0" y1="37" x2="256" y2="37"/><line class="guide" x1="0" y1="223" x2="256" y2="223"/></svg>
+</div>
+<div style="grid-column:8 / span 5;display:flex;flex-direction:column;gap:18px;justify-content:center">
+<h2 class="h" style="font-size:34px">Muninn is the raven of memory. Here it sits on the record it keeps.</h2>
+<p class="p">The perch is a rune stick: the notches cut in it are the decisions the raven guards. Every edge of the bird is a straight cut, the way a carver works wood, so it reads as Nordic and not as stock art.</p>
+<div style="border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:8px">
+<p class="p">— Construction: straight segments only, no curves. Back and breast share one slant; the perch runs at 8.5°; the eye is a square turned 45°.</p>
+<p class="p">— The artwork spans y 37–223 on the 256 grid, centred, 6% margin on the long side.</p>
+<p class="p">— One unit, u = 12, the thickness of the perch, sets the gaps in every lockup.</p>
+</div>
+</div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>03</span></div>
+</section>
+
+<!-- page: symbol -->
+<section class="s">
+<div class="hd"><span>03 · Symbol</span><span>Sizes and screens</span></div>
+<div style="display:flex;align-items:flex-end;gap:36px;padding-bottom:22px;border-bottom:1px solid var(--line)">
+<div><svg class="mk" viewBox="0 0 256 256" style="width:192px;height:192px;color:var(--brand);" aria-hidden="true"><use href="#mark"/></svg><div class="cap">192 px</div></div>
+<div><svg class="mk" viewBox="0 0 256 256" style="width:96px;height:96px;color:var(--brand);" aria-hidden="true"><use href="#mark"/></svg><div class="cap">96</div></div>
+<div><svg class="mk" viewBox="0 0 256 256" style="width:64px;height:64px;color:var(--brand);" aria-hidden="true"><use href="#mark"/></svg><div class="cap">64</div></div>
+<div><svg class="mk" viewBox="0 0 256 256" style="width:32px;height:32px;color:var(--brand);" aria-hidden="true"><use href="#mark"/></svg><div class="cap">32</div></div>
+<div><svg class="mk" viewBox="0 0 256 256" style="width:24px;height:24px;color:var(--brand);" aria-hidden="true"><use href="#mark-small"/></svg><div class="cap">24 · small</div></div>
+<div><svg class="mk" viewBox="0 0 256 256" style="width:16px;height:16px;color:var(--brand);" aria-hidden="true"><use href="#mark-small"/></svg><div class="cap">16 · small</div></div>
+<div style="flex:1"></div>
+<div style="max-width:250px"><div class="k">Small-size cut</div><p class="p" style="font-size:12px">Below 32 px the wing slit, the throat notches, one leg and the stick’s notches go; the eye and the perch grow. The main symbol is used from 32 px.</p></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;flex:1">
+<div class="box" style="background:#ecedef;padding:14px">
+<div style="display:flex;gap:6px;align-items:center;background:#fff;border-radius:8px 8px 0 0;padding:8px 10px;width:190px"><span class="brand tile" style="width:16px;height:16px;border-radius:3px"><svg class="mk" viewBox="0 0 256 256" style="width:13px;height:13px;color:var(--brand);color:var(--paper)" aria-hidden="true"><use href="#mark-small"/></svg></span><span style="font-size:11px">Muninn · memory</span></div>
+<div style="background:#fff;height:120px;padding:12px"><span class="bar" style="width:70%"></span><span class="bar" style="width:50%;margin-top:8px"></span></div>
+<div class="cap">Browser tab</div></div>
+<div class="box paper tile" style="gap:22px;flex-direction:column">
+<div style="display:flex;gap:22px">
+<div class="brand tile" style="width:84px;height:84px;border-radius:20px;box-shadow:0 10px 22px rgba(0,0,0,.18)"><svg class="mk" viewBox="0 0 256 256" style="width:62px;height:62px;color:var(--brand);color:var(--paper)" aria-hidden="true"><use href="#mark-small"/></svg></div>
+<div class="ink tile" style="width:84px;height:84px;border-radius:50%;box-shadow:0 10px 22px rgba(0,0,0,.18)"><svg class="mk" viewBox="0 0 256 256" style="width:56px;height:56px;color:var(--brand);color:var(--brand-light)" aria-hidden="true"><use href="#mark"/></svg></div></div>
+<div class="cap">App icon · avatar</div></div>
+<div class="box ink tile" style="flex-direction:column;gap:14px"><svg class="mk" viewBox="0 0 256 256" style="width:120px;height:120px;color:var(--brand);color:var(--brand-light)" aria-hidden="true"><use href="#mark"/></svg><div class="cap" style="color:#bdbdbd">On a dark ground: light ochre</div></div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>04</span></div>
+</section>
+
+<!-- page: colour and type -->
+<section class="s">
+<div class="hd"><span>04 · Colour and type</span><span>Ochre, raven ink, bone</span></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:220px">
+<div class="brand" style="padding:14px;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:14px">Red ochre</b><span class="cap" style="color:var(--on-brand)">#A63A24 · 166 58 36<br>The mark on light grounds, tiles</span></div>
+<div style="background:var(--brand-light);color:var(--ink);padding:14px;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:14px">Light ochre</b><span class="cap" style="color:var(--ink)">#D2654C · 210 101 76<br>The mark on dark grounds</span></div>
+<div class="ink" style="padding:14px;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:14px">Raven ink</b><span class="cap" style="color:#bdbdbd">#16171A · 22 23 26<br>The name, text, dark grounds</span></div>
+<div class="paper box" style="padding:14px;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:14px">Bone</b><span class="cap">#EEEAE1 · 238 234 225<br>Light grounds, the mark on ochre</span></div>
+</div>
+<p class="cap" style="margin-top:10px">Contrast: ochre on bone 5.4:1 · ochre on white 6.5:1 · bone on ochre 5.4:1 · light ochre on ink 4.9:1 · ink on bone 14.9:1 · ochre on ink 2.8:1, so never ochre on ink.</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px;border-top:1px solid var(--line);padding-top:20px">
+<div><div class="k">Name and display · Chakra Petch 700</div><div style="font:700 54px/1 'Chakra Petch';letter-spacing:-.01em">Aa Muninn</div><p class="cap">The name (outlined in the logo files), headings</p></div>
+<div><div class="k">Text · Inter</div><div style="font:500 54px/1 Inter;letter-spacing:-.03em">Aa Gg</div><p class="cap">Docs, site, interfaces</p></div>
+<div><div class="k">Code · JetBrains Mono</div><div style="font:400 48px/1 'JetBrains Mono'">{a}</div><p class="cap">Terminal and examples</p></div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>05</span></div>
+</section>
+
+<!-- page: lockups -->
+<section class="s">
+<div class="hd"><span>05 · Lockups</span><span>Versions, clear space, misuse</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;height:250px">
+<div class="paper tile"><img src="logo/muninn-horizontal.svg" alt="Muninn horizontal lockup" style="width:290px"></div>
+<div class="ink tile"><img src="logo/muninn-horizontal-on-dark.svg" alt="Muninn horizontal lockup on dark" style="width:290px"></div>
+<div class="paper tile"><img src="logo/muninn-stacked.svg" alt="Muninn stacked lockup" style="width:150px"></div>
+</div>
+<div class="g12" style="margin-top:20px;column-gap:16px">
+<div class="box tile" style="grid-column:span 4">
+<div style="border:1px dashed #9a9a9a;padding:18px"><img src="logo/muninn-horizontal.svg" alt="" style="width:240px;display:block"></div>
+<span class="cap" style="position:absolute;left:12px;bottom:10px">Clear space = 3u on every side (u = perch thickness)</span></div>
+<div style="grid-column:span 8;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px">
+<div class="box tile" style="flex-direction:column"><span class="wm" style="font-size:22px;transform:scaleX(1.5)">Muninn</span><span class="cap">Do not stretch</span></div>
+<div class="box tile" style="flex-direction:column"><svg class="mk" viewBox="0 0 256 256" style="width:60px;height:60px;color:var(--brand);transform:rotate(-18deg);color:var(--brand)" aria-hidden="true"><use href="#mark"/></svg><span class="cap">Do not rotate</span></div>
+<div class="box tile ink" style="flex-direction:column"><svg class="mk" viewBox="0 0 256 256" style="width:60px;height:60px;color:var(--brand);color:var(--brand)" aria-hidden="true"><use href="#mark"/></svg><span class="cap" style="color:#bdbdbd">No dark ochre on ink</span></div>
+<div class="box tile" style="flex-direction:column"><span style="font:400 34px/1 Georgia,serif">Muninn</span><span class="cap">No other font</span></div>
+</div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>06</span></div>
+</section>
+
+<!-- page: in the product -->
+<section class="s">
+<div class="hd"><span>06 · In the product</span><span>Terminal, README, website, stickers</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;flex:1">
+<div style="background:#1e1e1e;border-radius:8px;overflow:hidden;display:flex;flex-direction:column">
+<div style="height:22px;background:#2d2d2d;display:flex;gap:6px;align-items:center;padding:0 10px"><i style="width:8px;height:8px;border-radius:50%;background:#555"></i><i style="width:8px;height:8px;border-radius:50%;background:#555"></i><i style="width:8px;height:8px;border-radius:50%;background:#555"></i></div>
+<div style="padding:16px;display:flex;gap:16px;align-items:center;font:400 12px/1.6 var(--font-mono);color:#d4d4d4"><svg class="mk" viewBox="0 0 256 256" style="width:64px;height:64px;color:var(--brand);color:var(--brand-light)" aria-hidden="true"><use href="#mark"/></svg><div>$ muninn status<br><span style="color:var(--brand-light)">MUNINN</span> [status line]<br>$ <span style="opacity:.6">▌</span></div></div></div>
+<div style="background:#0d1117;border-radius:8px;padding:16px;color:#e6edf3">
+<div style="border-bottom:1px solid #30363d;padding-bottom:10px"><img src="logo/muninn-horizontal-on-dark.svg" alt="" style="height:40px;display:block"></div>
+<div style="display:flex;gap:6px;margin:10px 0"><i style="width:54px;height:12px;border-radius:3px;background:#238636"></i><i style="width:54px;height:12px;border-radius:3px;background:#e8a825"></i></div>
+<span class="bar" style="background:#21262d;width:90%"></span><span class="bar" style="background:#21262d;width:70%;margin-top:8px"></span><div class="cap" style="color:#8b949e;margin-top:14px">README · GitHub, dark theme</div></div>
+<div class="box" style="display:flex;flex-direction:column">
+<div style="height:18px;background:#eceff2;display:flex;gap:5px;align-items:center;padding:0 8px"><i style="width:7px;height:7px;border-radius:50%;background:#c9ced4"></i><i style="width:7px;height:7px;border-radius:50%;background:#c9ced4"></i></div>
+<div style="height:36px;display:flex;align-items:center;gap:8px;padding:0 14px;border-bottom:1px solid #eee"><svg class="mk" viewBox="0 0 256 256" style="width:22px;height:22px;color:var(--brand);color:var(--brand)" aria-hidden="true"><use href="#mark"/></svg><span class="wm" style="font-size:18px">Muninn</span><span style="flex:1"></span><span class="bar" style="width:40px"></span><span class="bar" style="width:40px"></span><span class="brand" style="width:56px;height:18px;border-radius:4px"></span></div>
+<div style="padding:16px 14px;display:flex;gap:16px;flex:1"><div style="flex:1"><b style="font:700 18px/1.15 var(--font-name);display:block;margin-bottom:10px">Keeps up when you change your mind.</b><span class="bar" style="width:80%"></span><span class="bar" style="width:60%;margin-top:6px"></span></div><div class="paper" style="width:130px"></div></div>
+<div class="cap" style="padding:0 14px 8px">Website · skeleton</div></div>
+<div style="background:#3a3d42;border-radius:10px;display:flex;align-items:center;justify-content:center;position:relative">
+<div style="width:300px;height:180px;background:#2e3135;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:24px"><span class="brand tile" style="width:78px;height:78px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.4)"><svg class="mk" viewBox="0 0 256 256" style="width:52px;height:52px;color:var(--brand);color:var(--paper)" aria-hidden="true"><use href="#mark"/></svg></span><span class="tile" style="width:110px;height:52px;background:var(--paper);border-radius:10px;transform:rotate(-8deg)"><span class="wm" style="font-size:26px">Muninn</span></span></div>
+<span class="cap" style="position:absolute;left:12px;bottom:8px;color:#d0d0d0">Laptop stickers</span></div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>07</span></div>
+</section>
+
+<!-- page: social -->
+<section class="s">
+<div class="hd"><span>07 · Social</span><span>GitHub</span></div>
+<div style="display:grid;grid-template-columns:2fr 1fr;gap:20px;flex:1;align-items:start">
+<div><img src="social/github-social-preview.png" alt="GitHub social preview" style="width:100%;display:block"><div class="cap">social/github-social-preview.png · 1280×640 · repository social preview</div></div>
+<div><img src="social/github-avatar.png" alt="GitHub avatar" style="width:220px;display:block;border-radius:50%"><div class="cap">social/github-avatar.png · 500×500 · organisation avatar, safe in a circle crop</div></div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span>08</span></div>
+</section>
+
+<!-- page: delivery -->
+<section class="s">
+<div class="hd"><span>08 · Delivery</span><span>Files and next steps</span></div>
+<div class="g12" style="margin-top:8px">
+<div style="grid-column:span 7;font:400 12px/1.75 var(--font-mono);background:var(--paper);padding:18px 20px">assets/brand/<br>├─ logo/ symbol, small cut, horizontal, stacked, wordmark<br>│&nbsp;&nbsp;&nbsp;&nbsp;colour, on dark, black, white · png/ 64–1024, lockup 800 and 1600<br>├─ web/ favicon.svg · favicon.ico · favicon-32 · apple-touch-icon<br>│&nbsp;&nbsp;&nbsp;&nbsp;icon-192 · icon-512 · maskable-512 · og-image · manifest · head-snippet<br>├─ social/ github-social-preview · github-avatar<br>├─ tokens.json · README.md<br>└─ brand-book.html · this document</div>
+<div style="grid-column:9 / span 4;display:flex;flex-direction:column;gap:12px">
+<div class="k">Next steps</div>
+<p class="p">1 · A trademark search before public use: perched-bird and raven marks are common.</p>
+<p class="p">2 · Upload the social preview in the repository settings and the avatar to the organisation.</p>
+<p class="p">3 · Use the identity in the README and its animations: a separate task, since the hero GIFs are drawn from the old logo.</p>
+</div>
+</div>
+<div class="ft"><span>Muninn · Brand book</span><span class="credit">Identity made with kothar · github.com/ilien-dev/kothar</span><span>09</span></div>
+</section>
+
+</main>
+
+<!-- Credit: keep in every report. One ink, quiet, at the very end. -->
+<footer class="colo">
+<svg viewBox="6 6 52 52" style="width:28px;height:28px;flex:none;color:#151515" role="img" aria-label="kothar logo"><path fill="currentColor" d="M8 8h48v14H22v34H8z"/><circle fill="currentColor" cx="43" cy="43" r="12"/></svg>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font:600 13px/1 var(--font-text)">Identity made with kothar</span>
+<span style="font:400 11px/1.3 var(--font-mono);color:#4a4a4a">Name, logo and brand for a project, with an AI agent</span>
+</div>
+<span style="flex:1"></span>
+<a href="https://github.com/ilien-dev/kothar">github.com/ilien-dev/kothar</a>
+</footer>
+</body>
+</html>

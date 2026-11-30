@@ -1,0 +1,112 @@
+<!--palette
+bg      #16171A #F4F1EA
+panel   #1F2126 #FFFFFF
+line    #34373E #DCD6CA
+ink     #EEEAE1 #16171A
+body    #C9C4B8 #3E3A33
+muted   #9A958A #6A645A
+accent  #E07A62 #A63A24
+bubble  #2A2C32 #EFEAE0
+-->
+<!--brief
+sentence: People who build with Claude Code or Codex stop explaining their project again every session: the assistant remembers what they decided, and when they change their mind it only sees the new decision.
+input and output: a decision said in a session and later replaced ("use SQLite" -> "switch to Postgres"); Muninn stores both as decision cards, retires the first, and the next session receives only the second. Real behaviour: README.md "A quick example" (gzip -> zstd), crates/muninn-core/src/cue.rs (decision blocks), docs/technical-overview.md.
+figures: 93% = 252 of 270 tasks used the current decision with Muninn, 78% (208 of 268) with claude-mem; 0 of 54 = replaced values written back with Muninn (claude-mem 10 of 54). Source: docs/why-muninn.md, README "Test results".
+left out as unfinished: other assistants (planned), shared team memory (not yet).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Muninn keeps a project's decisions. Day 1 the user says use SQLite, day 4 switch to Postgres. Each message becomes a decision card in Muninn's store on the user's computer, and the SQLite card is stamped retired. On day 18 a new session starts and Muninn hands it only the Postgres card, so the assistant answers using Postgres.">
+<style>
+@keyframes m1{0%,1%{opacity:0}4%,90%{opacity:1}94%,100%{opacity:0}}
+@keyframes c1{0%,12%{opacity:0}15%,91%{opacity:1}95%,100%{opacity:0}}
+@keyframes m2{0%,21%{opacity:0}24%,91%{opacity:1}95%,100%{opacity:0}}
+@keyframes c2{0%,36%{opacity:0}39%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes rt{0%,42%{opacity:0}45%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes dv{0%,51%{opacity:0}54%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes rp{0%,67%{opacity:0}70%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes p1{0%,3%{transform:translate(0,0);opacity:0}4%{opacity:1}12%{transform:translate(-66px,262px);opacity:1}15%,100%{transform:translate(-66px,262px);opacity:0}}
+@keyframes p2{0%,26%{transform:translate(0,0);opacity:0}27%{opacity:1}36%{transform:translate(170px,216px);opacity:1}39%,100%{transform:translate(170px,216px);opacity:0}}
+@keyframes p3{0%,56%{transform:translate(0,0);opacity:0}57%{opacity:1}67%{transform:translate(-92px,-156px);opacity:1}70%,100%{transform:translate(-92px,-156px);opacity:0}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes caret{0%,100%{opacity:1}50%{opacity:0}}
+.m1{animation:m1 12s ease-out infinite;animation-delay:-7s}.c1{animation:c1 12s ease-out infinite;animation-delay:-7s}
+.m2{animation:m2 12s ease-out infinite;animation-delay:-7s}.c2{animation:c2 12s ease-out infinite;animation-delay:-7s}
+.rt{animation:rt 12s ease-out infinite;animation-delay:-7s}.dv{animation:dv 12s ease-out infinite;animation-delay:-7s}
+.rp{animation:rp 12s ease-out infinite;animation-delay:-7s}
+.p1{animation:p1 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-7s}
+.p2{animation:p2 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-7s}
+.p3{animation:p3 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-7s}
+.glow{animation:glow 3.2s ease-in-out infinite}
+.caret{animation:caret 1.1s steps(1,end) infinite}
+</style>
+<rect width="1280" height="640" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan still"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="664" fill="url(#bd-scan)"/></g>
+
+<!-- text block -->
+<g id="logo" transform="translate(56 52) scale(.25)" fill="$accent"><path fill-rule="evenodd" d="M240 77L198 51L176 37L150 47L124 81L60 151L16 185L30 201L100 171L150 165L176 131L186 107L174 103L190 93L180 88L198 81ZM182 52L189 59L182 66L175 59ZM146 97L151 101L116 139L111 135Z"/><path d="M128 167h8v34h-8zM146 165h8v32h-8z"/><path fill-rule="evenodd" d="M36 211L236 181V193L36 223ZM178 192h4v7h-4zM192 190h4v7h-4zM206 188h4v7h-4z"/></g>
+<text id="name" x="124" y="96" class="b" font-size="34" fill="$ink">Muninn</text>
+<text id="tagline" class="b" font-size="38" fill="$ink"><tspan x="64" y="192">Remembers what you decided.</tspan><tspan x="64" y="240" fill="$accent">Puts away what you changed.</tspan></text>
+<text id="about" class="s" font-size="20" fill="$body"><tspan x="64" y="300">Persistent memory for Claude Code and Codex.</tspan><tspan x="64" y="328">It runs on your computer: no cloud, no API key.</tspan></text>
+<g id="facts">
+<text x="64" y="420" class="b" font-size="34" fill="$accent">93%</text>
+<text x="64" y="448" class="s" font-size="16" fill="$body">used the current decision</text>
+<text x="64" y="470" class="s" font-size="16" fill="$muted">claude-mem: 78%</text>
+<text x="304" y="420" class="b" font-size="34" fill="$ink">0 of 54</text>
+<text x="304" y="448" class="s" font-size="16" fill="$body">old decisions written back</text>
+<text x="304" y="470" class="s" font-size="16" fill="$muted">claude-mem: 10 of 54</text>
+<text x="64" y="524" class="s" font-size="14" fill="$muted">Same tasks, same conversations, graded by a fixed check.</text>
+</g>
+
+<!-- picture -->
+<g id="stage" transform="translate(-22 22) scale(1.035)">
+<g data-kit="window"><rect x="680" y="48" width="560" height="268" rx="12" fill="$panel" stroke="$line" stroke-width="1.5"/><path d="M680 82H1240" stroke="$line" stroke-width="1.5"/><circle cx="700" cy="65" r="5" fill="$line"/><circle cx="716" cy="65" r="5" fill="$line"/><circle cx="732" cy="65" r="5" fill="$line"/><text x="960" y="70" class="m" font-size="14" fill="$muted" text-anchor="middle">Claude Code · my-app</text></g>
+
+<g class="m1">
+<g data-kit="chip"><rect x="700" y="98" width="60" height="28" rx="14" fill="none" stroke="$muted" stroke-width="1.5"/><text x="729.8" y="116.9" class="s" font-size="14" fill="$muted" text-anchor="middle">Day 1</text></g>
+<rect x="776" y="94" width="228" height="36" rx="10" fill="$bubble"/><text x="792" y="118" class="s" font-size="16" fill="$ink">Let's use SQLite.</text>
+</g>
+<g class="m2">
+<g data-kit="chip"><rect x="700" y="144" width="60" height="28" rx="14" fill="none" stroke="$muted" stroke-width="1.5"/><text x="729.8" y="162.9" class="s" font-size="14" fill="$muted" text-anchor="middle">Day 4</text></g>
+<rect x="776" y="140" width="292" height="36" rx="10" fill="$bubble"/><text x="792" y="164" class="s" font-size="16" fill="$ink">Switch to Postgres instead.</text>
+</g>
+<g class="dv">
+<path d="M700 204H866M1054 204H1220" stroke="$line" stroke-width="1.5"/>
+<text x="960" y="209" class="m" font-size="14" fill="$muted" text-anchor="middle">Day 18 · new session</text>
+</g>
+<g class="rp">
+<rect x="700" y="226" width="410" height="40" rx="10" fill="$bubble"/><rect x="700" y="226" width="5" height="40" fill="$accent"/>
+<text x="720" y="252" class="s" font-size="16" fill="$ink">Using Postgres, as you decided.</text>
+<g data-asset="zondicons:checkmark" data-icon="the answer is right" data-size="24" transform="translate(1070 234) scale(1.2)" fill="$accent"><path fill="$accent" d="m0 11l2-2l5 5L18 3l2 2L7 18z"/></g>
+</g>
+<rect class="caret" x="704" y="282" width="9" height="18" fill="$accent"/>
+<text x="722" y="297" class="m" font-size="14" fill="$muted">ask anything</text>
+
+<!-- the store -->
+<rect x="680" y="344" width="560" height="176" rx="14" fill="$panel" stroke="$accent" stroke-width="2"/>
+<g transform="translate(700 358) scale(.125)" fill="$accent"><path fill-rule="evenodd" d="M240 77L198 51L176 37L150 47L124 81L60 151L16 185L30 201L100 171L150 165L176 131L186 107L174 103L190 93L180 88L198 81ZM182 52L189 59L182 66L175 59ZM146 97L151 101L116 139L111 135Z"/><path d="M128 167h8v34h-8zM146 165h8v32h-8z"/><path fill-rule="evenodd" d="M36 211L236 181V193L36 223Z"/></g>
+<text x="740" y="381" class="b" font-size="18" fill="$ink">Muninn</text>
+<g data-asset="zondicons:computer-laptop" data-icon="your computer" data-size="24" transform="translate(1066 362) scale(1.2)" fill="$muted"><path fill="$muted" d="M18 16h2v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1v-1h2V4c0-1.1.9-2 2-2h12a2 2 0 0 1 2 2zM4 4v9h12V4zm4 11v1h4v-1z"/></g>
+<text x="1098" y="381" class="s" font-size="14" fill="$muted">your computer</text>
+<circle class="glow" cx="1222" cy="376" r="5" fill="$accent"/>
+
+<g class="c1">
+<rect x="700" y="404" width="250" height="96" rx="12" fill="$bubble" stroke="$line" stroke-width="1.5"/>
+<text x="718" y="436" class="b" font-size="18" fill="$ink">decision #1</text>
+<text x="718" y="470" class="s" font-size="16" fill="$body">use SQLite</text>
+</g>
+<g class="rt">
+<path d="M714 465H812" stroke="$accent" stroke-width="2.5"/>
+<g data-kit="chip"><rect x="862" y="418" width="74" height="28" rx="14" fill="none" stroke="$accent" stroke-width="1.5"/><text x="899" y="436.9" class="s" font-size="14" fill="$accent" text-anchor="middle">retired</text></g>
+</g>
+<g class="c2">
+<rect x="970" y="404" width="250" height="96" rx="12" fill="$bubble" stroke="$accent" stroke-width="2"/>
+<text x="988" y="436" class="b" font-size="18" fill="$ink">decision #2</text>
+<text x="988" y="470" class="s" font-size="16" fill="$body">use Postgres</text>
+<g data-kit="chip"><rect x="1132" y="418" width="74" height="28" rx="14" fill="$accent"/><text x="1169" y="436.9" class="s" font-size="14" fill="$bg" text-anchor="middle">current</text></g>
+</g>
+
+<!-- parcels: only in transit -->
+<g transform="translate(878 118)"><rect class="p1" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+<g transform="translate(910 164)"><rect class="p2" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+<g transform="translate(1082 392)"><rect class="p3" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+</g>
+</svg>

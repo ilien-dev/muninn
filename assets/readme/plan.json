@@ -1,0 +1,143 @@
+{
+  "audience": "general",
+  "audience_confirmed": true,
+  "sentence": "People who build with Claude Code or Codex stop explaining their project again every session: the assistant remembers what they decided, and when they change their mind it only sees the new decision.",
+  "language": "en",
+  "translations": [],
+  "backdrop": "scan still",
+  "unfinished": [
+    {
+      "item": "Other assistants than Claude Code and Codex",
+      "source": "README.md:244",
+      "match": "Other assistants are planned for later",
+      "decision": "not-a-feature"
+    },
+    {
+      "item": "Shared team memory",
+      "source": "README.md:454",
+      "match": "Not yet. Each person's memory",
+      "decision": "not-a-feature"
+    },
+    {
+      "item": "Sentence in the technical overview about a refusal",
+      "source": "docs/technical-overview.md:168",
+      "match": "A refusal is not yet a better outcome",
+      "decision": "not-a-feature"
+    }
+  ],
+  "captures_agreed": false,
+  "hero": {
+    "file": "assets/hero.src.svg",
+    "shows": [
+      "a Claude Code session window",
+      "two messages over two days: use SQLite, then switch to Postgres",
+      "the Muninn store with decision cards",
+      "the SQLite card stamped retired",
+      "a new session that receives only the Postgres card"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What changes for you",
+      "role": "demo",
+      "docs": null,
+      "picture": {
+        "file": "assets/readme/demo.src.svg",
+        "type": "drawn",
+        "claim": "Asked two weeks later, a typical memory hands the assistant the old and the new decision and it writes the old one; Muninn hands it only the new one and it writes zstd.",
+        "shows": [
+          "two lanes: typical memory and Muninn",
+          "a gzip card and a zstd card",
+          "the assistant's answer gzip crossed out",
+          "the assistant's answer zstd with a tick"
+        ]
+      }
+    },
+    {
+      "heading": "What you get",
+      "role": "features",
+      "docs": null,
+      "picture": {
+        "file": "assets/readme/features.src.svg",
+        "type": "drawn",
+        "claim": "Muninn helps at four moments of a work session: when it starts, before a repeated mistake, when a written rule is about to be broken, and after a long chat is shortened.",
+        "shows": [
+          "a path with four stops",
+          "a catalog card at session start",
+          "a dead end card marked tried before",
+          "a CLAUDE.md rule turned into a lock",
+          "a shortened chat that gets its rule back"
+        ]
+      }
+    },
+    {
+      "heading": "How the Claude Code memory plugin works",
+      "role": "how",
+      "docs": "docs/technical-overview.md",
+      "picture": {
+        "file": "assets/readme/how.src.svg",
+        "type": "drawn",
+        "claim": "Muninn listens at the edges of each session: it reads your words when you write, and saves what you decided when the session ends, all inside your computer.",
+        "shows": [
+          "a laptop outline as the boundary",
+          "a message bubble going into a small database",
+          "matching cards coming back with a 700-token meter",
+          "a session end writing new cards",
+          "a cloud outside that nothing reaches"
+        ]
+      }
+    },
+    {
+      "heading": "Does it work? Test results",
+      "role": "results",
+      "docs": "docs/why-muninn.md",
+      "picture": null
+    },
+    {
+      "heading": "Install",
+      "role": "install",
+      "docs": "docs/install.md",
+      "picture": {
+        "file": "assets/readme/install.src.svg",
+        "type": "drawn",
+        "claim": "Two lines in Claude Code install it, one more turns it on in a project, and the status line ends green.",
+        "shows": [
+          "a terminal typing /plugin marketplace add, /plugin install, /muninn:init",
+          "three setup chips that light in turn",
+          "a status line MUNINN GREEN"
+        ]
+      }
+    },
+    {
+      "heading": "Questions",
+      "role": "faq",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "Limits",
+      "role": "limits",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "About the name",
+      "role": "about",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "License",
+      "role": "license",
+      "docs": null,
+      "picture": null
+    }
+  ],
+  "assets": {
+    "icons": {
+      "family": "zondicons",
+      "variant": null,
+      "why": "Solid glyphs with flat, cut silhouettes, like the rune raven: no thin strokes, read at small sizes"
+    }
+  }
+}

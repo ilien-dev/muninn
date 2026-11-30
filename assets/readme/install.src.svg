@@ -1,0 +1,52 @@
+<!--palette
+bg      #16171A #F4F1EA
+panel   #1F2126 #FFFFFF
+line    #34373E #DCD6CA
+ink     #EEEAE1 #16171A
+body    #C9C4B8 #3E3A33
+muted   #9A958A #6A645A
+accent  #E07A62 #A63A24
+bubble  #2A2C32 #EFEAE0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="A Claude Code window where the user types /plugin marketplace add ilien-dev/muninn, then /plugin install muninn@muninn, restarts, types /muninn:init and /muninn:status, and the last line reads MUNINN 9/9 GREEN. Beside it three steps light in turn: plugin installed, memory folder created, hooks on.">
+<style>
+@keyframes l1{0%,3%{opacity:0}6%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes l2{0%,15%{opacity:0}18%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes l3{0%,25%{opacity:0}28%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes l4{0%,37%{opacity:0}40%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes l5{0%,52%{opacity:0}55%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes l6{0%,60%{opacity:0}63%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes s1{0%,19%{opacity:.55}23%,92%{opacity:1}97%,100%{opacity:.55}}
+@keyframes s2{0%,41%{opacity:.55}45%,93%{opacity:1}98%,100%{opacity:.55}}
+@keyframes s3{0%,63%{opacity:.55}67%,94%{opacity:1}99%,100%{opacity:.55}}
+@keyframes caret{0%,100%{opacity:1}50%{opacity:0}}
+.l1{animation:l1 14s ease-out infinite;animation-delay:-10s}.l2{animation:l2 14s ease-out infinite;animation-delay:-10s}
+.l3{animation:l3 14s ease-out infinite;animation-delay:-10s}.l4{animation:l4 14s ease-out infinite;animation-delay:-10s}
+.l5{animation:l5 14s ease-out infinite;animation-delay:-10s}.l6{animation:l6 14s ease-out infinite;animation-delay:-10s}
+.s1{animation:s1 14s ease-out infinite;animation-delay:-10s}.s2{animation:s2 14s ease-out infinite;animation-delay:-10s}
+.s3{animation:s3 14s ease-out infinite;animation-delay:-10s}
+.caret{animation:caret 1.1s steps(1,end) infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan still"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)"/></g>
+
+<text id="eyebrow" x="64" y="64" class="m" font-size="14" fill="$accent" letter-spacing="2">INSTALL</text>
+<text id="title" class="b" font-size="38" fill="$ink"><tspan x="64" y="118">Two lines to install,</tspan><tspan x="64" y="164">one to start</tspan></text>
+<text id="sub" class="s" font-size="18" fill="$body"><tspan x="64" y="210">Typed in Claude Code.</tspan></text>
+
+<g id="stage">
+<g data-kit="window"><rect x="500" y="28" width="500" height="392" rx="12" fill="$panel" stroke="$line" stroke-width="1.5"/><path d="M500 62H1000" stroke="$line" stroke-width="1.5"/><circle cx="520" cy="45" r="5" fill="$line"/><circle cx="536" cy="45" r="5" fill="$line"/><circle cx="552" cy="45" r="5" fill="$line"/><text x="750" y="50" class="m" font-size="14" fill="$muted" text-anchor="middle">Claude Code</text></g>
+<g class="l1"><text x="524" y="104" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="104" class="m" font-size="16" fill="$ink">/plugin marketplace add ilien-dev/muninn</text></g>
+<g class="l2"><text x="524" y="148" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="148" class="m" font-size="16" fill="$ink">/plugin install muninn@muninn</text></g>
+<g class="l3"><text x="544" y="188" class="m" font-size="16" fill="$muted">restart Claude Code</text></g>
+<g class="l4"><text x="524" y="236" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="236" class="m" font-size="16" fill="$ink">/muninn:init</text></g>
+<g class="l5"><text x="524" y="280" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="280" class="m" font-size="16" fill="$ink">/muninn:status</text></g>
+<g class="l6"><rect x="524" y="300" width="200" height="40" rx="8" fill="$bubble" stroke="$accent" stroke-width="2"/><text x="540" y="326" class="m" font-size="16" fill="$accent">MUNINN 9/9 GREEN</text></g>
+<rect class="caret" x="526" y="368" width="9" height="18" fill="$accent"/>
+
+<!-- what each step sets up -->
+<g class="s1"><rect x="1032" y="76" width="208" height="84" rx="12" fill="$panel" stroke="$accent" stroke-width="2"/><text x="1052" y="110" class="b" font-size="18" fill="$ink">Plugin added</text><text x="1052" y="138" class="s" font-size="14" fill="$body">once per computer</text></g>
+<g class="s2"><rect x="1032" y="182" width="208" height="84" rx="12" fill="$panel" stroke="$accent" stroke-width="2"/><text x="1052" y="216" class="b" font-size="18" fill="$ink">.muninn/ folder</text><text x="1052" y="244" class="s" font-size="14" fill="$body">once per project</text></g>
+<g class="s3"><rect x="1032" y="288" width="208" height="84" rx="12" fill="$panel" stroke="$accent" stroke-width="2"/><text x="1052" y="322" class="b" font-size="18" fill="$ink">Memory on</text><text x="1052" y="350" class="s" font-size="14" fill="$body">from this chat on</text></g>
+</g>
+</svg>

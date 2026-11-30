@@ -1,0 +1,93 @@
+<!--palette
+bg      #16171A #F4F1EA
+panel   #1F2126 #FFFFFF
+line    #34373E #DCD6CA
+ink     #EEEAE1 #16171A
+body    #C9C4B8 #3E3A33
+muted   #9A958A #6A645A
+accent  #E07A62 #A63A24
+bubble  #2A2C32 #EFEAE0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="Inside a box labelled your computer: a question, which port does the API use, goes into Muninn, which finds the matching card, API port 8080, and hands it to the assistant under a 700-token limit. When the session ends, what was decided is saved as a new card. A parcel that heads for the cloud outside stops at the wall.">
+<style>
+@keyframes p1{0%,4%{transform:translate(0,0);opacity:0}5%{opacity:1}16%{transform:translate(210px,0);opacity:1}19%,100%{transform:translate(210px,0);opacity:0}}
+@keyframes hit{0%,17%{opacity:0}20%,40%{opacity:1}46%,100%{opacity:0}}
+@keyframes p2{0%,22%{transform:translate(0,0);opacity:0}23%{opacity:1}34%{transform:translate(198px,0);opacity:1}37%,100%{transform:translate(198px,0);opacity:0}}
+@keyframes ev{0%,35%{opacity:0}39%,92%{opacity:1}97%,100%{opacity:0}}
+@keyframes bar{0%,36%{transform:scaleX(.05)}46%,92%{transform:scaleX(1)}100%{transform:scaleX(.05)}}
+@keyframes end{0%,50%{opacity:0}54%,93%{opacity:1}98%,100%{opacity:0}}
+@keyframes p3{0%,56%{transform:translate(0,0);opacity:0}57%{opacity:1}68%{transform:translate(248px,-66px);opacity:1}71%,100%{transform:translate(248px,-66px);opacity:0}}
+@keyframes nc{0%,69%{opacity:0}73%,93%{opacity:1}98%,100%{opacity:0}}
+@keyframes out{0%,76%{transform:translate(0,0);opacity:0}77%{opacity:1}86%{transform:translate(176px,0);opacity:1}89%,100%{transform:translate(176px,0);opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.p1{animation:p1 14s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-9s}
+.hit{animation:hit 14s ease-out infinite;animation-delay:-9s}
+.p2{animation:p2 14s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-9s}
+.ev{animation:ev 14s ease-out infinite;animation-delay:-9s}
+.bar{animation:bar 14s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-9s;transform-box:fill-box;transform-origin:0 50%}
+.end{animation:end 14s ease-out infinite;animation-delay:-9s}
+.p3{animation:p3 14s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-9s}
+.nc{animation:nc 14s ease-out infinite;animation-delay:-9s}
+.out{animation:out 14s cubic-bezier(.4,0,1,1) infinite;animation-delay:-9s}
+.flow{animation:flow 1.2s linear infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan still"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)"/></g>
+
+<text id="eyebrow" x="64" y="64" class="m" font-size="14" fill="$accent" letter-spacing="2">HOW IT WORKS</text>
+<text id="title" class="b" font-size="38" fill="$ink"><tspan x="64" y="118">It listens at the</tspan><tspan x="64" y="164">edges of a session</tspan></text>
+<text id="sub" class="s" font-size="18" fill="$body"><tspan x="64" y="210">Nothing leaves your computer.</tspan></text>
+
+<g id="stage">
+<!-- the computer: the wall -->
+<rect x="490" y="28" width="684" height="396" rx="18" fill="none" stroke="$body" stroke-width="2.5"/>
+<g data-asset="zondicons:computer-laptop" data-icon="your computer" data-size="24" transform="translate(512 44) scale(1.2)" fill="$muted"><path fill="$muted" d="M18 16h2v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1v-1h2V4c0-1.1.9-2 2-2h12a2 2 0 0 1 2 2zM4 4v9h12V4zm4 11v1h4v-1z"/></g>
+<text x="546" y="63" class="s" font-size="16" fill="$muted">your computer</text>
+
+<!-- 1 you write -->
+<rect x="512" y="104" width="196" height="72" rx="12" fill="$bubble"/>
+<text x="530" y="134" class="s" font-size="16" fill="$ink">Which port does</text>
+<text x="530" y="158" class="s" font-size="16" fill="$ink">the API use?</text>
+<text x="512" y="202" class="s" font-size="16" fill="$muted">you write</text>
+
+<!-- 2 Muninn -->
+<rect x="736" y="84" width="208" height="208" rx="14" fill="$panel" stroke="$accent" stroke-width="2"/>
+<g transform="translate(756 96) scale(.11)" fill="$accent"><path fill-rule="evenodd" d="M240 77L198 51L176 37L150 47L124 81L60 151L16 185L30 201L100 171L150 165L176 131L186 107L174 103L190 93L180 88L198 81ZM182 52L189 59L182 66L175 59ZM146 97L151 101L116 139L111 135Z"/><path d="M128 167h8v34h-8zM146 165h8v32h-8z"/><path fill-rule="evenodd" d="M36 211L236 181V193L36 223Z"/></g>
+<text x="792" y="117" class="b" font-size="18" fill="$ink">Muninn</text>
+<rect x="750" y="134" width="180" height="40" rx="8" fill="$bubble"/><text x="766" y="160" class="s" font-size="16" fill="$ink">API port is 8080</text>
+<rect class="hit" x="750" y="134" width="180" height="40" rx="8" fill="none" stroke="$accent" stroke-width="2"/>
+<rect x="750" y="184" width="180" height="40" rx="8" fill="$bubble"/><text x="766" y="210" class="s" font-size="16" fill="$body">use pnpm</text>
+<g class="nc"><rect x="750" y="234" width="180" height="40" rx="8" fill="$bubble" stroke="$accent" stroke-width="1.5" stroke-dasharray="4 3"/><text x="766" y="260" class="s" font-size="16" fill="$accent">new card</text></g>
+
+<!-- 3 back as evidence -->
+<rect x="968" y="84" width="184" height="148" rx="14" fill="$panel" stroke="$line" stroke-width="1.5"/>
+<text x="986" y="114" class="b" font-size="18" fill="$ink">Assistant</text>
+<g class="ev"><rect x="986" y="128" width="148" height="40" rx="8" fill="$bubble" stroke="$accent" stroke-width="1.5"/><text x="1002" y="154" class="s" font-size="16" fill="$ink">port is 8080</text></g>
+<g data-kit="progress"><rect x="986" y="186" width="148" height="10" rx="5" fill="$line"/><rect class="bar" x="986" y="186" width="30" height="10" rx="5" fill="$accent"/></g>
+<text x="986" y="220" class="m" font-size="14" fill="$muted">max 700 tokens</text>
+
+<!-- 4 the session ends -->
+<rect x="512" y="292" width="196" height="88" rx="12" fill="$bubble"/>
+<g class="end"><rect x="530" y="312" width="140" height="8" rx="4" fill="$muted"/><rect x="530" y="332" width="110" height="8" rx="4" fill="$muted"/><rect x="530" y="352" width="128" height="8" rx="4" fill="$accent"/></g>
+<text x="512" y="404" class="s" font-size="16" fill="$muted">session ends</text>
+
+<!-- connectors -->
+<path class="flow" d="M712 140H728" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="8 16"/>
+<path d="M722 133l8 7-8 7" fill="none" stroke="$muted" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="flow" d="M946 148H962" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="8 16"/>
+<path d="M956 141l8 7-8 7" fill="none" stroke="$muted" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<path class="flow" d="M712 336H730V262H742" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="8 16"/>
+<path d="M736 255l8 7-8 7" fill="none" stroke="$muted" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1092 310H1124" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="6 6"/>
+<g data-asset="zondicons:block" data-icon="blocked: nothing leaves" data-size="28" transform="translate(1130 296) scale(1.4)" fill="$accent"><path fill="$accent" d="M0 10a10 10 0 1 1 20 0a10 10 0 0 1-20 0m16.32-4.9L5.09 16.31A8 8 0 0 0 16.32 5.09zm-1.41-1.42A8 8 0 0 0 3.68 14.91z"/></g>
+<!-- the cloud outside the wall -->
+<g data-asset="zondicons:cloud" data-icon="the cloud, outside" data-size="36" transform="translate(1206 300) scale(1.8)" fill="$muted"><path fill="$muted" d="M16.88 9.1A4 4 0 0 1 16 17H5a5 5 0 0 1-1-9.9V7a3 3 0 0 1 4.52-2.59A4.98 4.98 0 0 1 17 8c0 .38-.04.74-.12 1.1"/></g>
+
+<!-- parcels -->
+<g transform="translate(608 128)"><rect class="p1" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+<g transform="translate(806 141)"><rect class="p2" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+<g transform="translate(588 310)"><rect class="p3" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+<g transform="translate(918 297)"><rect class="out" opacity="0" width="26" height="26" rx="6" fill="$muted"/></g>
+</g>
+</svg>

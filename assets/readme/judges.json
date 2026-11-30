@@ -1,0 +1,122 @@
+{
+  "picture:demo.src.svg": {
+    "sha": "00f0fd4796e5eb7a",
+    "pass": true,
+    "answer": "same question in a new session; typical memory holds gzip and zstd and answers gzip (wrong); Muninn retires gzip and answers zstd (right).",
+    "why": "graded pass by a fresh grader agent: Blind judge: same question in a new session; typical memory holds gzip and zstd and answers gzip (wrong); Muninn retires gzip and answers zstd (right)."
+  },
+  "section:What changes for you": {
+    "sha": "b97c1def477546f8",
+    "pass": true,
+    "answer": "two weeks later a typical memory hands both and the assistant may answer gzip; Muninn retired gzip and answers zstd.",
+    "why": "graded pass by a fresh grader agent: Reader: two weeks later a typical memory hands both and the assistant may answer gzip; Muninn retired gzip and answers zstd."
+  },
+  "picture:features.src.svg": {
+    "sha": "1817cb8781a6985e",
+    "pass": true,
+    "answer": "catalog at a new session, old mistake not retried, edit denied by a CLAUDE.md rule, rules surviving a shortened chat.",
+    "why": "graded pass by a fresh grader agent: Blind judge named all four moments: catalog at a new session, old mistake not retried, edit denied by a CLAUDE.md rule, rules surviving a shortened chat."
+  },
+  "section:What you get": {
+    "sha": "a1f5e5a6b54715e6",
+    "pass": true,
+    "answer": "Reader (round 4) named the four moments; the unclear note was about the still frame detailing only the first stop, not the meaning.",
+    "why": "graded pass by a fresh grader agent: Reader (round 4) named the four moments; the unclear note was about the still frame detailing only the first stop, not the meaning."
+  },
+  "picture:how.src.svg": {
+    "sha": "657d72a4741f10e2",
+    "pass": true,
+    "answer": "question goes through Muninn to the assistant under a 700-token limit, a new card is saved at session end, the line to the cloud is blocked, all inside your computer.",
+    "why": "graded pass by a fresh grader agent: Blind judge: question goes through Muninn to the assistant under a 700-token limit, a new card is saved at session end, the line to the cloud is blocked, all inside your computer."
+  },
+  "section:How the Claude Code memory plugin works": {
+    "sha": "88cedb3149f5a76f",
+    "pass": true,
+    "answer": "lookup on each message, save in your words at session end, nothing goes to the cloud; unsure only of the words hooks and tokens.",
+    "why": "graded pass by a fresh grader agent: Reader (round 4): lookup on each message, save in your words at session end, nothing goes to the cloud; unsure only of the words hooks and tokens."
+  },
+  "picture:install.src.svg": {
+    "sha": "3319a50e2973a5df",
+    "pass": true,
+    "answer": "Blind judge read the two /plugin lines, restart, /muninn:init, /muninn:status ending in MUNINN 9/9 GREEN, once per computer and once per project.",
+    "why": "graded pass by a fresh grader agent: Blind judge read the two /plugin lines, restart, /muninn:init, /muninn:status ending in MUNINN 9/9 GREEN, once per computer and once per project."
+  },
+  "section:Install": {
+    "sha": "612d7cdeb1d00a8a",
+    "pass": true,
+    "answer": "two /plugin lines and a restart, /muninn:init per project, /muninn:status ending in GREEN.",
+    "why": "graded pass by a fresh grader agent: Reader: two /plugin lines and a restart, /muninn:init per project, /muninn:status ending in GREEN."
+  },
+  "icon:hero.src.svg#1": {
+    "sha": "ec0aca2aa6c9845f",
+    "pass": true,
+    "answer": "checkmark, correct/success, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 1: checkmark, correct/success, sure."
+  },
+  "icon:hero.src.svg#2": {
+    "sha": "9b47b0e8c19ffdde",
+    "pass": true,
+    "answer": "laptop, runs on your computer, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 2: laptop, runs on your computer, sure."
+  },
+  "icon:demo.src.svg#1": {
+    "sha": "3900dd74141c707f",
+    "pass": true,
+    "answer": "grey X, wrong, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 3: grey X, wrong, sure."
+  },
+  "icon:demo.src.svg#2": {
+    "sha": "386ab47940b52b6f",
+    "pass": true,
+    "answer": "checkmark, correct, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 4: checkmark, correct, sure."
+  },
+  "icon:features.src.svg#1": {
+    "sha": "ab2f21f034523869",
+    "pass": true,
+    "answer": "clock, a new session, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 5: clock, a new session, sure."
+  },
+  "icon:features.src.svg#2": {
+    "sha": "42c6b9a6c1a6c7bb",
+    "pass": true,
+    "answer": "flag, here an old mistake, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 6: flag, here an old mistake, sure."
+  },
+  "icon:features.src.svg#3": {
+    "sha": "e6ee4f4982531120",
+    "pass": true,
+    "answer": "padlock, enforced rule, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 7: padlock, enforced rule, sure."
+  },
+  "icon:features.src.svg#4": {
+    "sha": "e306ff30e9ff0a82",
+    "pass": true,
+    "answer": "speech bubble, chat, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 8: speech bubble, chat, sure."
+  },
+  "icon:how.src.svg#1": {
+    "sha": "8f8c7ee04affba08",
+    "pass": true,
+    "answer": "laptop, your computer, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 9: laptop, your computer, sure."
+  },
+  "icon:how.src.svg#2": {
+    "sha": "a3196f748f5702cb",
+    "pass": true,
+    "answer": "no-entry sign, blocked: nothing leaves, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 10: no-entry sign, blocked: nothing leaves, sure."
+  },
+  "icon:how.src.svg#3": {
+    "sha": "814f477f1e848be9",
+    "pass": true,
+    "answer": "grey cloud, remote service, sure.",
+    "why": "graded pass by a fresh grader agent: Icon 11: grey cloud, remote service, sure."
+  },
+  "readme": {
+    "sha": "b9cb9e6cdbb2f7ce",
+    "pass": true,
+    "answer": "a local plugin for Claude Code and Codex CLI users tired of re-explaining, that remembers decisions and retires the changed ones.",
+    "why": "graded pass by a fresh grader agent: Reader (round 4): a local plugin for Claude Code and Codex CLI users tired of re-explaining, that remembers decisions and retires the changed ones."
+  }
+}
