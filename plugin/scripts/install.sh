@@ -10,7 +10,7 @@ set -eu
 VERSION="${MUNINN_VERSION:-1.0.3}"
 DEST="${1:-${CLAUDE_PLUGIN_ROOT:-$HOME/.local/share/muninn}/bin}"
 BIN_DIR="${MUNINN_BIN_DIR:-$HOME/.local/bin}"
-OWNER="${MUNINN_REPO:-ilien-dev/muninn}"
+OWNER="${MUNINN_REPO:-illien-dev/muninn}"
 # MUNINN_RELEASE_URL points at a mirror holding the same assets (and serves the install test)
 REPO="${MUNINN_RELEASE_URL:-https://github.com/${OWNER}/releases/download/v${VERSION}}"
 os=$(uname -s | tr '[:upper:]' '[:lower:]'); arch=$(uname -m)

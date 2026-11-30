@@ -27,4 +27,4 @@ omission. The table mirrors `design/ENGINE.md` §12.
 | Treating a queued or scripted Codex message as the user's | In Codex 0.166.0 any process can add to a session's queue, and a queued item names no author. Such a message, a `codex exec` prompt and a session not opened by a person are kept as excerpts at trust 1 and never typed |
 
 What it does, with numbers, is in `README.md` and the gate reports in
-[ilien-dev/muninn-experiments](https://github.com/ilien-dev/muninn-experiments/tree/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/).
+[illien-dev/muninn-experiments](https://github.com/illien-dev/muninn-experiments/tree/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/).

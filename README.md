@@ -11,7 +11,7 @@
 <p align="center"><b>Claude Code memory that remembers what you decided and puts away what you changed.</b></p>
 
 <p align="center">
-  <a href="https://github.com/ilien-dev/muninn/actions/workflows/ci.yml"><img src="https://github.com/ilien-dev/muninn/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/illien-dev/muninn/actions/workflows/ci.yml"><img src="https://github.com/illien-dev/muninn/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex-a63a24" alt="Works with Claude Code and Codex">
   <img src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-30363d" alt="Runs on Windows, macOS and Linux">
   <img src="https://img.shields.io/badge/cloud-none-8cc06f" alt="No cloud service">
@@ -121,13 +121,13 @@ change your mind. The full comparison, the tools not tested yet and the raw resu
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/install-dark.svg">
-  <img src="assets/readme/install-light.svg" alt="A Claude Code window types /plugin marketplace add ilien-dev/muninn, /plugin install muninn@muninn, restart, /muninn:init and /muninn:status, ending on MUNINN 9/9 GREEN. Beside it: plugin added once per computer, .muninn folder once per project, memory on from this chat." width="100%">
+  <img src="assets/readme/install-light.svg" alt="A Claude Code window types /plugin marketplace add illien-dev/muninn, /plugin install muninn@muninn, restart, /muninn:init and /muninn:status, ending on MUNINN 9/9 GREEN. Beside it: plugin added once per computer, .muninn folder once per project, memory on from this chat." width="100%">
 </picture></p>
 
 Type these two lines in Claude Code, one at a time, then restart it:
 
 ```text
-/plugin marketplace add ilien-dev/muninn
+/plugin marketplace add illien-dev/muninn
 /plugin install muninn@muninn
 ```
 
@@ -140,7 +140,7 @@ status line, `/muninn:status`, should end in `GREEN`. It works on Windows, macOS
 Run these in a terminal, then open Codex, type `/hooks` and approve Muninn's hooks:
 
 ```sh
-codex plugin marketplace add ilien-dev/muninn
+codex plugin marketplace add illien-dev/muninn
 codex plugin add muninn@muninn
 ```
 
@@ -237,7 +237,7 @@ morning it starts from nothing. Muninn is the one that comes back carrying what 
 
 ## License
 
-Muninn is © 2026 ilien, under the [GNU Affero General Public License, version 3 only](LICENSE),
+Muninn is © 2026 illien, under the [GNU Affero General Public License, version 3 only](LICENSE),
 with the extra terms in [`NOTICE`](NOTICE). Anyone may use, change, host and sell it. A changed
 version that is shared or offered over a network must publish its source, and every copy keeps
-the notice "Based on Muninn by ilien". To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md).
+the notice "Based on Muninn by illien". To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md).

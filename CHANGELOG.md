@@ -4,7 +4,7 @@ Names like v17 or v38 in these entries are test runs, numbered in the order they
 they are not releases. Releases are the numbered headings, such as 0.2.0. See
 [how to read the test names](docs/technical-overview.md#how-to-read-the-test-names).
 
-## 2.0.2 — 2026-11-30
+## 2.0.3 — 2026-11-30
 
 Documentation and identity only. The binary is 2.0.0's.
 
@@ -14,12 +14,25 @@ Documentation and identity only. The binary is 2.0.0's.
   avatar and social preview, `tokens.json` and a brand book. The old files in `assets/` and
   `assets/motion/` stay where they were; the README no longer uses them.
 - **The README is written for people who use Claude Code or Codex without being programmers.**
-  It has a new animated header and four drawn scenes: the gzip and zstd example, what you get,
-  how it works and how to install it. Its headings and first lines use the words people search
+  The 2.0.2 header is replaced by one drawn with the new logo, and the README gains four drawn
+  scenes: the gzip and zstd example, what you get, how it works and how to install it. Its headings and first lines use the words people search
   with, found in Google's suggestions, GitHub search and the pages that rank today.
 - **Install, setup, updating and the rules that block moved to
   [docs/install.md](docs/install.md)**, with the speeds and what happens when Muninn breaks. The
   old README anchors still lead to the matching sections.
+- **The plugin's description and keywords** in both plugin manifests and the marketplace use the
+  same search words as the README and the repository's description on GitHub.
+
+## 2.0.2 — 2026-11-16
+
+Documentation only. The binary is 2.0.0's.
+
+- **The README opens with a new hero**, an animated SVG in place of the GIF, in
+  `assets/hero-dark.svg` and `assets/hero-light.svg`, with its source in `assets/hero.src.svg`.
+  It shows a Monday note replaced on Thursday and put away, and the 0 of 54 figure from the
+  comparison further down the README. The old GIFs stay in `assets/motion`.
+- **The heading under it is centered**, and the tagline became a three-line description that
+  says the same as the paragraphs below it.
 
 ## 2.0.1 — 2026-11-15
 
@@ -40,7 +53,7 @@ Documentation only. The binary is 2.0.0's.
 
 These come from a second review of real use, on copies of the eleven stores one person had used
 Muninn in. The measurements are usage-v4 in
-[muninn-experiments](https://github.com/ilien-dev/muninn-experiments). Its `RESULTS.md` has each
+[muninn-experiments](https://github.com/illien-dev/muninn-experiments). Its `RESULTS.md` has each
 figure below beside 1.2.0's, and says where the measurement is weak. It publishes counts and
 record ids only. The projects stay private.
 
@@ -308,7 +321,7 @@ What changed:
 
 These come from 773 sessions and 1,200 subagent transcripts from the ten stores one person
 had used Muninn in. The measurements are usage-v1 to usage-v3 in
-[muninn-experiments](https://github.com/ilien-dev/muninn-experiments), which publishes counts
+[muninn-experiments](https://github.com/illien-dev/muninn-experiments), which publishes counts
 and record ids only. The projects stay private.
 
 - **Subagents get memory.** Before this, 1 of the 1,200 subagents had been given any, and 667 of
@@ -396,7 +409,7 @@ These come from reading the stores of several projects one person had used Munin
   70 summary sentences had become decisions and invariants at trust 3. The check now looks
   past the notice, and `maintain` retires, once, the records already on file whose turn was
   a summary: 19 in one store, none in three others checked. The measurement is extract-v1 in
-  [muninn-experiments](https://github.com/ilien-dev/muninn-experiments). The other filters it
+  [muninn-experiments](https://github.com/illien-dev/muninn-experiments). The other filters it
   tested (past-tense narrative, a question before an image placeholder, a bug report with no
   wanted behaviour, pasted code, the tail of a wrapped line) removed 23.5% of the noise on
   the held-out split against the 30% registered, and did not ship. The `extract_dump`
@@ -477,7 +490,7 @@ These come from reading the stores of several projects one person had used Munin
 
 - **Installing downloads far less.** The experiments (pre-registrations, gate reports,
   harnesses and raw results, 35,796 files) moved to
-  [ilien-dev/muninn-experiments](https://github.com/ilien-dev/muninn-experiments), copied byte
+  [illien-dev/muninn-experiments](https://github.com/illien-dev/muninn-experiments), copied byte
   for byte. The repository a marketplace install clones went from 36,322 files to 528, and from
   about 134 MB to about 27 MB, most of it the README's GIFs. The install commands no longer need
   `--sparse`. The rule corpus the CI gates read stays here, and the docs link to the experiments
@@ -507,7 +520,7 @@ These come from reading the stores of several projects one person had used Munin
   action, and answers the questions people search for: why Claude Code forgets between sessions,
   why it ignores `CLAUDE.md`, and how Muninn compares with claude-mem. The plugin manifests carry
   the same description and more keywords, and `site/` is a landing page for
-  `ilien-dev.github.io/muninn`, published by `pages.yml`.
+  `illien-dev.github.io/muninn`, published by `pages.yml`.
 - **The README shows what Muninn does, with animations.** The gzip-to-zstd example, the test
   results, what happens in the background and six everyday cases each have a GIF, in a light and
   a dark version. A comparison table and a questions section cover what people ask before

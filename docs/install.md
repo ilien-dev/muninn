@@ -17,7 +17,7 @@ itself asks for; Codex needs nothing extra.
 Type these two lines in Claude Code, one at a time:
 
 ```text
-/plugin marketplace add ilien-dev/muninn
+/plugin marketplace add illien-dev/muninn
 /plugin install muninn@muninn
 ```
 
@@ -29,7 +29,7 @@ megabytes (5.5 MB on Windows), and checks the download before using it.
 Run these in a terminal:
 
 ```sh
-codex plugin marketplace add ilien-dev/muninn
+codex plugin marketplace add illien-dev/muninn
 codex plugin add muninn@muninn
 ```
 

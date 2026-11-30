@@ -19,7 +19,7 @@ if (-not (Test-Path -LiteralPath $bin)) {
     $version = if ($env:MUNINN_VERSION) { $env:MUNINN_VERSION } else {
       (Get-Content -Raw -LiteralPath $manifest | ConvertFrom-Json).version
     }
-    $owner = if ($env:MUNINN_REPO) { $env:MUNINN_REPO } else { 'ilien-dev/muninn' }
+    $owner = if ($env:MUNINN_REPO) { $env:MUNINN_REPO } else { 'illien-dev/muninn' }
     $repo = if ($env:MUNINN_RELEASE_URL) { $env:MUNINN_RELEASE_URL } else {
       "https://github.com/$owner/releases/download/v$version"
     }

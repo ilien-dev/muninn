@@ -1,28 +1,29 @@
 {
   "name": "muninn",
-  "version": "2.0.2",
-  "description": "Persistent memory for Claude Code and Codex that never serves a replaced decision, and turns CLAUDE.md / AGENTS.md rules into permission rules and deny hooks. Local: one binary, SQLite, no cloud, no model in the read path.",
+  "version": "2.0.3",
+  "description": "Persistent memory for Claude Code, and Codex CLI persistent memory too. Claude Code memory that retires decisions you replaced and turns CLAUDE.md / AGENTS.md rules into settings that block. Local: no cloud, no API key.",
   "author": {
-    "name": "ilien",
-    "url": "https://github.com/ilien-dev/muninn"
+    "name": "illien",
+    "url": "https://github.com/illien-dev/muninn"
   },
-  "homepage": "https://github.com/ilien-dev/muninn",
-  "repository": "https://github.com/ilien-dev/muninn",
+  "homepage": "https://github.com/illien-dev/muninn",
+  "repository": "https://github.com/illien-dev/muninn",
   "license": "AGPL-3.0-only",
   "keywords": [
     "memory",
     "persistent-memory",
+    "claude-code-memory",
     "claude-code",
     "claude-code-plugin",
+    "claude-code-hooks",
     "codex",
     "codex-cli",
+    "agent-memory",
+    "ai-memory",
+    "long-term-memory",
     "claude-md",
     "agents-md",
-    "hooks",
-    "permissions",
-    "guardrails",
     "local-first",
-    "sqlite",
-    "deterministic"
+    "sqlite"
   ]
 }

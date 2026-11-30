@@ -36,16 +36,16 @@
     "why": "graded pass by a fresh grader agent: Reader (round 4): lookup on each message, save in your words at session end, nothing goes to the cloud; unsure only of the words hooks and tokens."
   },
   "picture:install.src.svg": {
-    "sha": "3319a50e2973a5df",
+    "sha": "f57ae0417a65f35c",
     "pass": true,
-    "answer": "Blind judge read the two /plugin lines, restart, /muninn:init, /muninn:status ending in MUNINN 9/9 GREEN, once per computer and once per project.",
-    "why": "graded pass by a fresh grader agent: Blind judge read the two /plugin lines, restart, /muninn:init, /muninn:status ending in MUNINN 9/9 GREEN, once per computer and once per project."
+    "answer": "Blind judge (round 5) saw the two /plugin lines, /muninn:init per project and MUNINN 9/9 GREEN.",
+    "why": "graded pass by a fresh grader agent: Blind judge (round 5) saw the two /plugin lines, /muninn:init per project and MUNINN 9/9 GREEN."
   },
   "section:Install": {
-    "sha": "612d7cdeb1d00a8a",
+    "sha": "23ebc2e003a4b2c6",
     "pass": true,
-    "answer": "two /plugin lines and a restart, /muninn:init per project, /muninn:status ending in GREEN.",
-    "why": "graded pass by a fresh grader agent: Reader: two /plugin lines and a restart, /muninn:init per project, /muninn:status ending in GREEN."
+    "answer": "Reader (round 5): two /plugin lines, restart, /muninn:init per project, /muninn:status ends in GREEN.",
+    "why": "graded pass by a fresh grader agent: Reader (round 5): two /plugin lines, restart, /muninn:init per project, /muninn:status ends in GREEN."
   },
   "icon:hero.src.svg#1": {
     "sha": "ec0aca2aa6c9845f",
@@ -114,9 +114,9 @@
     "why": "graded pass by a fresh grader agent: Icon 11: grey cloud, remote service, sure."
   },
   "readme": {
-    "sha": "b9cb9e6cdbb2f7ce",
+    "sha": "1f69c1f59873d876",
     "pass": true,
-    "answer": "a local plugin for Claude Code and Codex CLI users tired of re-explaining, that remembers decisions and retires the changed ones.",
-    "why": "graded pass by a fresh grader agent: Reader (round 4): a local plugin for Claude Code and Codex CLI users tired of re-explaining, that remembers decisions and retires the changed ones."
+    "answer": "Reader (round 5): a local plugin for Claude Code or Codex users that remembers decisions and hides the old one when you change your mind.",
+    "why": "graded pass by a fresh grader agent: Reader (round 5): a local plugin for Claude Code or Codex users that remembers decisions and hides the old one when you change your mind."
   }
 }

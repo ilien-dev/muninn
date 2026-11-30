@@ -8,7 +8,7 @@ muted   #9A958A #6A645A
 accent  #E07A62 #A63A24
 bubble  #2A2C32 #EFEAE0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="A Claude Code window where the user types /plugin marketplace add ilien-dev/muninn, then /plugin install muninn@muninn, restarts, types /muninn:init and /muninn:status, and the last line reads MUNINN 9/9 GREEN. Beside it three steps light in turn: plugin installed, memory folder created, hooks on.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="A Claude Code window where the user types /plugin marketplace add illien-dev/muninn, then /plugin install muninn@muninn, restarts, types /muninn:init and /muninn:status, and the last line reads MUNINN 9/9 GREEN. Beside it three steps light in turn: plugin installed, memory folder created, hooks on.">
 <style>
 @keyframes l1{0%,3%{opacity:0}6%,92%{opacity:1}96%,100%{opacity:0}}
 @keyframes l2{0%,15%{opacity:0}18%,92%{opacity:1}96%,100%{opacity:0}}
@@ -36,7 +36,7 @@ bubble  #2A2C32 #EFEAE0
 
 <g id="stage">
 <g data-kit="window"><rect x="500" y="28" width="500" height="392" rx="12" fill="$panel" stroke="$line" stroke-width="1.5"/><path d="M500 62H1000" stroke="$line" stroke-width="1.5"/><circle cx="520" cy="45" r="5" fill="$line"/><circle cx="536" cy="45" r="5" fill="$line"/><circle cx="552" cy="45" r="5" fill="$line"/><text x="750" y="50" class="m" font-size="14" fill="$muted" text-anchor="middle">Claude Code</text></g>
-<g class="l1"><text x="524" y="104" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="104" class="m" font-size="16" fill="$ink">/plugin marketplace add ilien-dev/muninn</text></g>
+<g class="l1"><text x="524" y="104" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="104" class="m" font-size="16" fill="$ink">/plugin marketplace add illien-dev/muninn</text></g>
 <g class="l2"><text x="524" y="148" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="148" class="m" font-size="16" fill="$ink">/plugin install muninn@muninn</text></g>
 <g class="l3"><text x="544" y="188" class="m" font-size="16" fill="$muted">restart Claude Code</text></g>
 <g class="l4"><text x="524" y="236" class="m" font-size="16" fill="$accent">&gt;</text><text x="544" y="236" class="m" font-size="16" fill="$ink">/muninn:init</text></g>

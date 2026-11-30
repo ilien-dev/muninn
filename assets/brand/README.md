@@ -35,4 +35,4 @@ Chakra Petch 700 for the name and headings, Inter for text, JetBrains Mono for c
 - Below 32 px, use the small cut.
 - Don't stretch, rotate or recolour the mark, don't set the name in another font, and don't put red ochre on raven ink.
 
-Identity made with [kothar](https://github.com/ilien-dev/kothar).
+Identity made with [kothar](https://github.com/illien-dev/kothar).
