@@ -2,8 +2,8 @@
 
 Version 1.0
 
-Thank you for contributing to Muninn (the "Project"), maintained by ilien
-<code@ilien.dev> (the "Maintainer"). This agreement records the rights you give
+Thank you for contributing to Muninn (the "Project"), maintained by illien
+<code@illien.dev> (the "Maintainer"). This agreement records the rights you give
 the Maintainer in what you contribute. It does not transfer your copyright: you
 keep it, and you remain free to use your contribution in any way you like.
 
@@ -74,7 +74,7 @@ without warranties or conditions of any kind.
 ## 6. Other terms
 
 Nothing here obliges the Maintainer to accept or use a Contribution. This
-agreement does not give You any right to use the name Muninn or the name ilien
+agreement does not give You any right to use the name Muninn or the name illien
 beyond what the Project's license allows.
 
 ## How to sign

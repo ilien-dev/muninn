@@ -70,7 +70,7 @@ enum Cmd {
         json: bool,
     },
     /// Four-arm experiment (Gate 2): see experiment/PREREGISTRATION.md in
-    /// https://github.com/ilien-dev/muninn-experiments, which also holds the task files
+    /// https://github.com/illien-dev/muninn-experiments, which also holds the task files
     Experiment {
         #[arg(long)]
         config: PathBuf,

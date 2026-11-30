@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ilien-dev/muninn/actions/workflows/ci.yml"><img src="https://github.com/ilien-dev/muninn/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/illien-dev/muninn/actions/workflows/ci.yml"><img src="https://github.com/illien-dev/muninn/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex-e8a825" alt="Works with Claude Code and Codex">
   <img src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-30363d" alt="Runs on Windows, macOS and Linux">
   <img src="https://img.shields.io/badge/cloud-none-8cc06f" alt="No cloud service">
@@ -267,7 +267,7 @@ itself asks for; Codex needs nothing extra.
 Type these two lines in Claude Code, one at a time:
 
 ```
-/plugin marketplace add ilien-dev/muninn
+/plugin marketplace add illien-dev/muninn
 /plugin install muninn@muninn
 ```
 
@@ -279,7 +279,7 @@ megabytes (5.5 MB on Windows), and checks the download before using it.
 Run these in a terminal:
 
 ```sh
-codex plugin marketplace add ilien-dev/muninn
+codex plugin marketplace add illien-dev/muninn
 codex plugin add muninn@muninn
 ```
 
@@ -502,14 +502,14 @@ starts from nothing. Muninn is the one that comes back carrying what you decided
 
 ## License
 
-Muninn is © 2026 ilien and free to use under the
+Muninn is © 2026 illien and free to use under the
 [GNU Affero General Public License, version 3 only](LICENSE), with the extra terms in
 [`NOTICE`](NOTICE). In short:
 
 - Anyone may use, change, host and sell Muninn, including as a cloud service.
 - Anyone who shares a changed version, or offers one to people over a network, must publish its
   full source code under the same license.
-- Every copy must keep the notice "Based on Muninn by ilien - https://github.com/ilien-dev/muninn",
+- Every copy must keep the notice "Based on Muninn by illien - https://github.com/illien-dev/muninn",
   and a changed version must say it was changed.
 
 Want to contribute? There is a one-time [Contributor License Agreement](CLA.md); see

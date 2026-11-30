@@ -2,7 +2,7 @@
   "name": "muninn",
   "owner": {
     "name": "Muninn contributors",
-    "url": "https://github.com/ilien-dev/muninn"
+    "url": "https://github.com/illien-dev/muninn"
   },
   "metadata": {
     "description": "Persistent memory for Claude Code and Codex",

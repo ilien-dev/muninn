@@ -3,7 +3,7 @@
 Estado: enviado en 1.0.0. Fecha del diseño: 2026-09-12; las divergencias entre lo
 especificado y lo enviado están marcadas **Enviado** en su sección. Las de 2.0.0 salen de
 la segunda revisión de uso (usage-v4), y sus cifras están en
-`experiment/results/usage-v4/RESULTS.md` de `ilien-dev/muninn-experiments`. Toda referencia `[X]`
+`experiment/results/usage-v4/RESULTS.md` de `illien-dev/muninn-experiments`. Toda referencia `[X]`
 apunta a `research/00-evidence-log.md`. Las cifras `[H*]` `[I*]` `[M2]` son mediciones
 propias.
 

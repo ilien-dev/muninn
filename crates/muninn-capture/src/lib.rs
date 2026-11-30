@@ -92,7 +92,7 @@ mod smoke {
     fn parses_real_transcripts_when_present() {
         let home = std::env::var("HOME").unwrap_or_default();
         let dir =
-            std::path::PathBuf::from(&home).join(".claude/projects/-home-ilien-Projects-muninn");
+            std::path::PathBuf::from(&home).join(".claude/projects/-home-illien-Projects-muninn");
         if let Ok(rd) = std::fs::read_dir(&dir) {
             for e in rd.flatten() {
                 let p = e.path();

@@ -26,9 +26,9 @@ releases are numbered like 0.2.0.
   [`research/00-evidence-log.md`](../research/00-evidence-log.md).
 
 Every run is registered in
-[`experiment/PREREGISTRATION.md`](https://github.com/ilien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/PREREGISTRATION.md), with its
+[`experiment/PREREGISTRATION.md`](https://github.com/illien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/PREREGISTRATION.md), with its
 raw data under `experiment/results/`, both in
-[ilien-dev/muninn-experiments](https://github.com/ilien-dev/muninn-experiments).
+[illien-dev/muninn-experiments](https://github.com/illien-dev/muninn-experiments).
 
 ## What it does
 
@@ -144,8 +144,8 @@ evidence ids point into [`research/00-evidence-log.md`](../research/00-evidence-
 ## Does it work?
 
 Every result below comes from a test whose rules were written and timestamped before it ran, and
-the raw data is in [ilien-dev/muninn-experiments](https://github.com/ilien-dev/muninn-experiments). Most of the grids can be re-run from
-[`REPRODUCE.md`](https://github.com/ilien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/REPRODUCE.md); the ones seeded from private
+the raw data is in [illien-dev/muninn-experiments](https://github.com/illien-dev/muninn-experiments). Most of the grids can be re-run from
+[`REPRODUCE.md`](https://github.com/illien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/REPRODUCE.md); the ones seeded from private
 transcripts of this project cannot, and they say so.
 
 The first claim is not a score. A retired decision is never handed to the assistant, because the
@@ -340,7 +340,7 @@ it, nine rows of the table of changes shipped on their tests alone and a tenth o
 probes, and several of the registration's later texts were written after a figure had been
 seen. The full table is
 `experiment/results/usage-v4/RESULTS.md` in
-[ilien-dev/muninn-experiments](https://github.com/ilien-dev/muninn-experiments).
+[illien-dev/muninn-experiments](https://github.com/illien-dev/muninn-experiments).
 
 The labels behind the first five rows were made in two passes with a third reading where they
 disagreed. The second labeller had not seen the first labels but had read the analysis
@@ -484,7 +484,7 @@ one command and is in the repository, so a later version can be re-tested.
 The full list of what is claimed, what is not, and the limits of each result is in
 [`docs/claims.md`](claims.md). What Muninn deliberately does not do is in
 [`docs/scope.md`](scope.md). The commands to reproduce every number are in
-[`experiment/REPRODUCE.md`](https://github.com/ilien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/REPRODUCE.md) in ilien-dev/muninn-experiments.
+[`experiment/REPRODUCE.md`](https://github.com/illien-dev/muninn-experiments/blob/bc2fe5c7a73cdee32ea7b8bcccb6daeaf7287bf3/experiment/REPRODUCE.md) in illien-dev/muninn-experiments.
 
 ## Install
 
@@ -495,11 +495,11 @@ The repository is its own plugin marketplace, and both assistants read it from t
 
 ```sh
 # Claude Code (or /plugin marketplace add … inside a session)
-claude plugin marketplace add ilien-dev/muninn
+claude plugin marketplace add illien-dev/muninn
 claude plugin install muninn@muninn
 
 # Codex
-codex plugin marketplace add ilien-dev/muninn
+codex plugin marketplace add illien-dev/muninn
 codex plugin add muninn@muninn        # then approve the hooks once in /hooks
 ```
 
@@ -574,7 +574,7 @@ definition; in our test it survived a version bump that left the hooks unchanged
 `install.sh` also works on its own, for a machine where you would rather not install a plugin:
 
 ```sh
-curl -fsSLO https://github.com/ilien-dev/muninn/releases/latest/download/install.sh
+curl -fsSLO https://github.com/illien-dev/muninn/releases/latest/download/install.sh
 less install.sh          # read it before running it
 sh install.sh            # puts muninn in ~/.local/bin
 muninn init              # with Codex on the machine, also writes .codex/hooks.json for that binary
@@ -611,7 +611,7 @@ clone as a local marketplace. A local marketplace is used in place, so a rebuild
 hooks at the next session:
 
 ```sh
-git clone https://github.com/ilien-dev/muninn
+git clone https://github.com/illien-dev/muninn
 cd muninn
 cargo build --release -p muninn-cli
 mkdir -p plugin/bin && cp target/release/muninn plugin/bin/

@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muninn: persistent memory for Claude Code and Codex</title>
 <meta name="description" content="Local memory for Claude Code and Codex that drops a decision once you replace it, and turns CLAUDE.md and AGENTS.md rules into settings that block the action. No cloud, no API key.">
-<link rel="canonical" href="https://ilien-dev.github.io/muninn/">
+<link rel="canonical" href="https://illien-dev.github.io/muninn/">
 <link rel="icon" href="assets/muninn-symbol.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muninn: persistent memory for Claude Code and Codex">
 <meta property="og:description" content="Local memory for Claude Code and Codex that drops a decision once you replace it, and turns CLAUDE.md rules into settings that block the action.">
-<meta property="og:url" content="https://ilien-dev.github.io/muninn/">
-<meta property="og:image" content="https://ilien-dev.github.io/muninn/assets/muninn-social.png">
+<meta property="og:url" content="https://illien-dev.github.io/muninn/">
+<meta property="og:image" content="https://illien-dev.github.io/muninn/assets/muninn-social.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -23,8 +23,8 @@
   "operatingSystem": "Windows, macOS, Linux",
   "softwareVersion": "1.0.3",
   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
-  "codeRepository": "https://github.com/ilien-dev/muninn",
-  "url": "https://ilien-dev.github.io/muninn/",
+  "codeRepository": "https://github.com/illien-dev/muninn",
+  "url": "https://illien-dev.github.io/muninn/",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
@@ -80,7 +80,7 @@ it puts the old decision away. The assistant only sees what is true now.</p>
 <p>It runs on your computer, with no cloud service and no API key. Each message takes a few
 thousandths of a second longer.</p>
 
-<p><a href="https://github.com/ilien-dev/muninn"><b>Source code, install and full docs on GitHub</b></a></p>
+<p><a href="https://github.com/illien-dev/muninn"><b>Source code, install and full docs on GitHub</b></a></p>
 
 <h2>Test results</h2>
 <p>We tested it against two popular memory tools, claude-mem and agentmemory, on tasks that depended
@@ -92,7 +92,7 @@ against 208 of 268 with claude-mem.</li>
 <li>A replaced value written back into the work: 0 of 54 times with Muninn, 10 of 54 with claude-mem.</li>
 </ul>
 <p class="muted">Each test had its rules written down before it ran, and the raw results are in the
-repository. <a href="https://github.com/ilien-dev/muninn/blob/master/docs/why-muninn.md">The full comparison</a>.</p>
+repository. <a href="https://github.com/illien-dev/muninn/blob/master/docs/why-muninn.md">The full comparison</a>.</p>
 
 <h2>Rules that block instead of rules that get ignored</h2>
 <p>Claude Code reads <code>CLAUDE.md</code> as context, and a rule in it can be lost when a long
@@ -103,19 +103,19 @@ settings first and changes nothing until you say yes.</p>
 
 <h2>Install</h2>
 <p>In Claude Code, one line at a time:</p>
-<pre><code>/plugin marketplace add ilien-dev/muninn
+<pre><code>/plugin marketplace add illien-dev/muninn
 /plugin install muninn@muninn</code></pre>
 <p>For Codex, in a terminal:</p>
-<pre><code>codex plugin marketplace add ilien-dev/muninn
+<pre><code>codex plugin marketplace add illien-dev/muninn
 codex plugin add muninn@muninn</code></pre>
 <p>Then turn it on in each project with <code>/muninn:init</code> in Claude Code, or
 <code>muninn init</code> for Codex. It works on Windows, macOS and Linux.
-<a href="https://github.com/ilien-dev/muninn#install">Install details</a>.</p>
+<a href="https://github.com/illien-dev/muninn#install">Install details</a>.</p>
 
 <footer class="muted">
-Muninn 1.0.3 · <a href="https://github.com/ilien-dev/muninn/blob/master/LICENSE">AGPL-3.0-only</a> ·
-<a href="https://github.com/ilien-dev/muninn/blob/master/docs/technical-overview.md">How it works</a> ·
-<a href="https://github.com/ilien-dev/muninn/blob/master/CHANGELOG.md">Changelog</a>
+Muninn 1.0.3 · <a href="https://github.com/illien-dev/muninn/blob/master/LICENSE">AGPL-3.0-only</a> ·
+<a href="https://github.com/illien-dev/muninn/blob/master/docs/technical-overview.md">How it works</a> ·
+<a href="https://github.com/illien-dev/muninn/blob/master/CHANGELOG.md">Changelog</a>
 </footer>
 </main>
 </body>

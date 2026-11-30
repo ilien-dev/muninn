@@ -415,7 +415,7 @@ fn codex_hooks(bin: &str, win: Option<&str>) -> serde_json::Value {
 
 /// How to get the hooks when this binary is a plugin's.
 const CODEX_PLUGIN_HINT: &str = "The Codex plugin installs these hooks: `codex plugin \
-     marketplace add ilien-dev/muninn`, then `codex plugin add muninn@muninn`.";
+     marketplace add illien-dev/muninn`, then `codex plugin add muninn@muninn`.";
 
 /// A plugin's binary lives in a directory named after its version, which the next update
 /// replaces: hooks pinned to it stop at the first upgrade, and the Codex plugin already runs

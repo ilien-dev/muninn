@@ -8,7 +8,7 @@
 //!   cargo run -p muninn-capture --example supersede_probe -- \
 //!       <muninn-experiments>/experiment/loop6/heldout_phrasings.json
 //!
-//! (https://github.com/ilien-dev/muninn-experiments)
+//! (https://github.com/illien-dev/muninn-experiments)
 //!
 //! Add `--misses` to print only the pairs that are not detected.
 

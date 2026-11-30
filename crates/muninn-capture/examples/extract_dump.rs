@@ -9,7 +9,7 @@
 //! `transcripts` parses every `*.jsonl` in each directory the way ingest does. `phrasings`
 //! sends each message of a fixture as a one-turn session, `a` before `b`, so the guard set
 //! the head-to-head grids were seeded from can be compared before and after a change.
-//! (https://github.com/ilien-dev/muninn-experiments)
+//! (https://github.com/illien-dev/muninn-experiments)
 //!
 //! `item` is a hash of the project, the kind and the body: the same candidate keeps its id
 //! across builds, so two dumps join on it.

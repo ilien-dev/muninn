@@ -1,5 +1,5 @@
 name: pages
-# Publishes site/ as https://ilien-dev.github.io/muninn/, a landing page with its own title,
+# Publishes site/ as https://illien-dev.github.io/muninn/, a landing page with its own title,
 # description and structured data, so search engines have one page about Muninn besides the repo.
 on:
   push:

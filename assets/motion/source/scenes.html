@@ -877,10 +877,10 @@ def("local", {
 });
 
 /* 07 · INSTALL -------------------------------------------------------------- */
-const INST = [["> /plugin marketplace add ilien-dev/muninn", .4, 2, 2.8], ["> /plugin install muninn@muninn", 3, 4.2, 5], ["  restart · first session fetches Muninn, a few megabytes, and checks it", 5.2, 5.2, 0], ["> /muninn:init", 6.2, 7, 7.6], ["> /muninn:status", 8, 8.6, 0]];
+const INST = [["> /plugin marketplace add illien-dev/muninn", .4, 2, 2.8], ["> /plugin install muninn@muninn", 3, 4.2, 5], ["  restart · first session fetches Muninn, a few megabytes, and checks it", 5.2, 5.2, 0], ["> /muninn:init", 6.2, 7, 7.6], ["> /muninn:status", 8, 8.6, 0]];
 def("install", {
   w: 900, h: 360, dur: 12, poster: 10.4,
-  beats: [[.4, "/plugin marketplace add ilien-dev/muninn"], [2, "El anillo gira mientras trabaja; luego ✓"], [3, "/plugin install muninn@muninn"], [5.2, "Reinicio: descarga de unos pocos megabytes, verificada"], [6.2, "/muninn:init en el proyecto"], [8, "/muninn:status"], [9, "MUNINN · GREEN"]],
+  beats: [[.4, "/plugin marketplace add illien-dev/muninn"], [2, "El anillo gira mientras trabaja; luego ✓"], [3, "/plugin install muninn@muninn"], [5.2, "Reinicio: descarga de unos pocos megabytes, verificada"], [6.2, "/muninn:init en el proyecto"], [8, "/muninn:status"], [9, "MUNINN · GREEN"]],
   svg() {
     let s = `<g data-k="all"><rect x="20" y="20" width="860" height="320" rx="12" class="pn sk-line" stroke-width="1.5"/><path d="M20 32 a12 12 0 0 1 12 -12 H868 a12 12 0 0 1 12 12 V56 H20 Z" class="f-ln" opacity=".5"/>`;
     s += [44, 64, 84].map(x => `<circle cx="${x}" cy="38" r="5" class="f-mu" opacity=".6"/>`).join("") + `<text class="t mu" x="450" y="43" font-size="12" text-anchor="middle">Claude Code</text>`;
