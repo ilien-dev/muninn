@@ -1,0 +1,81 @@
+<!--palette
+bg      #16171A #F4F1EA
+panel   #1F2126 #FFFFFF
+line    #34373E #DCD6CA
+ink     #EEEAE1 #16171A
+body    #C9C4B8 #3E3A33
+muted   #9A958A #6A645A
+accent  #E07A62 #A63A24
+bubble  #2A2C32 #EFEAE0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="A path with four stops, lit one after another. At a new session the assistant gets the catalog of what is on record. Before a repeated mistake, dead end number 4, a redis cache that lost writes, comes back. When the assistant tries to edit the migrations folder that CLAUDE.md forbids, the edit is denied. After a long chat is shortened, the rule it lost comes back from Muninn.">
+<style>
+@keyframes lit{0%{opacity:0}3%,25%{opacity:1}28%,100%{opacity:0}}
+@keyframes turn{0%{opacity:0;transform:translateY(12px)}3%,25%{opacity:1;transform:translateY(0)}28%,100%{opacity:0;transform:translateY(-12px)}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.lit{animation:lit 16s ease-out infinite}
+.turn{animation:turn 16s cubic-bezier(.4,0,.2,1) infinite}
+.flow{animation:flow 1.2s linear infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan still"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)"/></g>
+
+<text id="eyebrow" x="64" y="64" class="m" font-size="14" fill="$accent" letter-spacing="2">WHAT YOU GET</text>
+<text id="title" class="b" font-size="38" fill="$ink"><tspan x="64" y="118">Four moments where</tspan><tspan x="64" y="164">it steps in</tspan></text>
+<text id="sub" class="s" font-size="18" fill="$body"><tspan x="64" y="210">You keep talking as usual.</tspan></text>
+
+<g id="stage">
+<!-- the path -->
+<path class="flow" d="M560 108H1070" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="8 16"/>
+<g><circle cx="560" cy="108" r="32" fill="$panel" stroke="$line" stroke-width="2"/>
+<g data-asset="zondicons:time" data-icon="a new session starts" data-size="24" transform="translate(548 96) scale(1.2)" fill="$accent"><path fill="$accent" d="M10 20a10 10 0 1 1 0-20a10 10 0 0 1 0 20m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m-1-7.59V4h2v5.59l3.95 3.95l-1.41 1.41z"/></g></g>
+<g><circle cx="730" cy="108" r="32" fill="$panel" stroke="$line" stroke-width="2"/>
+<g data-asset="zondicons:flag" data-icon="tried before, it failed" data-size="24" transform="translate(718 96) scale(1.2)" fill="$accent"><path fill="$accent" d="M7.667 12H2v8H0V0h12l.333 2H20l-3 6l3 6H8z"/></g></g>
+<g><circle cx="900" cy="108" r="32" fill="$panel" stroke="$line" stroke-width="2"/>
+<g data-asset="zondicons:lock-closed" data-icon="the rule is locked" data-size="24" transform="translate(888 96) scale(1.2)" fill="$accent"><path fill="$accent" d="M4 8V6a6 6 0 1 1 12 0v2h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-8c0-1.1.9-2 2-2zm5 6.73V17h2v-2.27a2 2 0 1 0-2 0M7 6v2h6V6a3 3 0 0 0-6 0"/></g></g>
+<g><circle cx="1070" cy="108" r="32" fill="$panel" stroke="$line" stroke-width="2"/>
+<g data-asset="zondicons:chat-bubble-dots" data-icon="a long chat" data-size="24" transform="translate(1058 96) scale(1.2)" fill="$accent"><path fill="$accent" d="m10 15l-4 4v-4H2a2 2 0 0 1-2-2V3c0-1.1.9-2 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2zM5 7v2h2V7zm4 0v2h2V7zm4 0v2h2V7z"/></g></g>
+<text x="560" y="172" class="s" font-size="16" fill="$body" text-anchor="middle">New session</text>
+<text x="730" y="172" class="s" font-size="16" fill="$body" text-anchor="middle">Old mistake</text>
+<text x="900" y="172" class="s" font-size="16" fill="$body" text-anchor="middle">Written rule</text>
+<text x="1070" y="172" class="s" font-size="16" fill="$body" text-anchor="middle">Long chat</text>
+<!-- the ring that walks the path -->
+<circle class="lit" style="animation-delay:-1.5s" cx="560" cy="108" r="42" fill="none" stroke="$accent" stroke-width="3"/><circle class="lit" opacity="0" style="animation-delay:-13.5s" cx="730" cy="108" r="42" fill="none" stroke="$accent" stroke-width="3"/><circle class="lit" opacity="0" style="animation-delay:-9.5s" cx="900" cy="108" r="42" fill="none" stroke="$accent" stroke-width="3"/><circle class="lit" opacity="0" style="animation-delay:-5.5s" cx="1070" cy="108" r="42" fill="none" stroke="$accent" stroke-width="3"/>
+
+<!-- the card: what happens at the lit stop -->
+<rect x="500" y="204" width="740" height="212" rx="14" fill="$panel" stroke="$line" stroke-width="1.5"/>
+<g class="turn" style="animation-delay:-1.5s">
+<rect x="524" y="228" width="420" height="164" rx="10" fill="$bubble"/>
+<text x="544" y="270" class="m" font-size="16" fill="$accent">[muninn:catalog]</text>
+<text x="544" y="304" class="m" font-size="16" fill="$ink">3 decisions · 2 rules</text>
+<text x="544" y="338" class="m" font-size="16" fill="$ink">1 correction</text>
+<text x="968" y="300" class="b" font-size="20" fill="$ink">Knows the plan</text>
+<text x="968" y="328" class="b" font-size="20" fill="$ink">before you ask</text>
+</g>
+<g class="turn" opacity="0" style="animation-delay:-13.5s">
+<rect x="524" y="228" width="420" height="164" rx="10" fill="$bubble"/>
+<text x="544" y="270" class="m" font-size="16" fill="$accent">dead end #4</text>
+<text x="544" y="304" class="m" font-size="16" fill="$ink">redis cache lost writes</text>
+<text x="544" y="338" class="m" font-size="16" fill="$muted">tried last week</text>
+<text x="968" y="300" class="b" font-size="20" fill="$ink">Not tried</text>
+<text x="968" y="328" class="b" font-size="20" fill="$ink">a second time</text>
+</g>
+<g class="turn" opacity="0" style="animation-delay:-9.5s">
+<rect x="524" y="228" width="420" height="164" rx="10" fill="$bubble"/>
+<text x="544" y="270" class="m" font-size="16" fill="$accent">CLAUDE.md</text>
+<text x="544" y="304" class="m" font-size="16" fill="$ink">never edit migrations/</text>
+<text x="544" y="338" class="m" font-size="16" fill="$muted">edit migrations/001.sql</text>
+<path d="M540 332H760" stroke="$accent" stroke-width="2.5"/>
+<text x="968" y="300" class="b" font-size="20" fill="$ink">Edit denied</text>
+<text x="968" y="328" class="b" font-size="20" fill="$ink">before it happens</text>
+</g>
+<g class="turn" opacity="0" style="animation-delay:-5.5s">
+<rect x="524" y="228" width="420" height="164" rx="10" fill="$bubble"/>
+<text x="544" y="270" class="m" font-size="16" fill="$accent">summary of a long chat</text>
+<text x="544" y="304" class="m" font-size="16" fill="$muted">rule: missing</text>
+<text x="544" y="338" class="m" font-size="16" fill="$ink">rule: back from Muninn</text>
+<text x="968" y="300" class="b" font-size="20" fill="$ink">Rules survive</text>
+<text x="968" y="328" class="b" font-size="20" fill="$ink">a shortened chat</text>
+</g>
+</g>
+</svg>

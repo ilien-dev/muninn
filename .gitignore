@@ -10,3 +10,7 @@ crates/muninn-bench/experiment/out-*/
 # README animation tooling
 assets/motion/source/node_modules/
 assets/motion/source/frames/
+
+# Brand and README tooling work folders
+.eco/
+.kothar/

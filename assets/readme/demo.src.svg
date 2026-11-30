@@ -1,0 +1,76 @@
+<!--palette
+bg      #16171A #F4F1EA
+panel   #1F2126 #FFFFFF
+line    #34373E #DCD6CA
+ink     #EEEAE1 #16171A
+body    #C9C4B8 #3E3A33
+muted   #9A958A #6A645A
+accent  #E07A62 #A63A24
+bubble  #2A2C32 #EFEAE0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="A new session asks how the project compresses files. In the top lane a typical memory hands the assistant two cards, gzip from Monday and zstd from Thursday, and it answers gzip, which is wrong. In the bottom lane Muninn has retired the gzip card and hands over only zstd, so the assistant answers zstd.">
+<style>
+@keyframes q{0%,2%{opacity:0}6%,92%{opacity:1}97%,100%{opacity:0}}
+@keyframes a1{0%,9%{transform:translate(0,0);opacity:0}10%{opacity:1}22%{transform:translate(388px,0);opacity:1}25%,100%{transform:translate(388px,0);opacity:0}}
+@keyframes a2{0%,13%{transform:translate(0,0);opacity:0}14%{opacity:1}26%{transform:translate(222px,0);opacity:1}29%,100%{transform:translate(222px,0);opacity:0}}
+@keyframes ans1{0%,28%{opacity:0}32%,92%{opacity:1}97%,100%{opacity:0}}
+@keyframes b1{0%,40%{transform:translate(0,0);opacity:0}41%{opacity:1}53%{transform:translate(222px,0);opacity:1}56%,100%{transform:translate(222px,0);opacity:0}}
+@keyframes ans2{0%,56%{opacity:0}60%,93%{opacity:1}98%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.q{animation:q 12s ease-out infinite;animation-delay:-8s}
+.a1{animation:a1 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-8s}
+.a2{animation:a2 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-8s}
+.ans1{animation:ans1 12s ease-out infinite;animation-delay:-8s}
+.b1{animation:b1 12s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-8s}
+.ans2{animation:ans2 12s ease-out infinite;animation-delay:-8s}
+.flow{animation:flow 1.2s linear infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan still"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)"/></g>
+
+<text id="eyebrow" x="64" y="64" class="m" font-size="14" fill="$accent" letter-spacing="2">WHAT CHANGES FOR YOU</text>
+<text id="title" class="b" font-size="38" fill="$ink"><tspan x="64" y="118">Two weeks later,</tspan><tspan x="64" y="164">it uses the new plan</tspan></text>
+<text id="sub" class="s" font-size="18" fill="$body"><tspan x="64" y="210">Monday gzip, Thursday zstd.</tspan></text>
+
+<g id="stage">
+<!-- the question of the new session -->
+<g class="q">
+<rect x="500" y="24" width="740" height="44" rx="10" fill="$panel" stroke="$line" stroke-width="1.5"/>
+<text x="520" y="52" class="m" font-size="14" fill="$muted">new session</text>
+<text x="640" y="52" class="s" font-size="16" fill="$ink">How does the project compress files?</text>
+</g>
+
+<!-- lane 1: a typical memory -->
+<rect x="500" y="84" width="740" height="160" rx="14" fill="$panel" stroke="$line" stroke-width="1.5"/>
+<text x="524" y="116" class="b" font-size="18" fill="$body">A typical memory</text>
+<g><rect x="524" y="136" width="150" height="84" rx="10" fill="$bubble"/><text x="542" y="170" class="b" font-size="18" fill="$ink">gzip</text><text x="542" y="200" class="s" font-size="14" fill="$muted">Monday</text></g>
+<g><rect x="690" y="136" width="150" height="84" rx="10" fill="$bubble"/><text x="708" y="170" class="b" font-size="18" fill="$ink">zstd</text><text x="708" y="200" class="s" font-size="14" fill="$muted">Thursday</text></g>
+<path class="flow" d="M852 178H900" fill="none" stroke="$muted" stroke-width="2" stroke-dasharray="8 16"/>
+<path d="M896 170l10 8-10 8" fill="none" stroke="$muted" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="ans1">
+<rect x="916" y="136" width="300" height="84" rx="10" fill="$bubble" stroke="$line" stroke-width="1.5"/>
+<text x="936" y="170" class="s" font-size="16" fill="$ink">Files are compressed</text>
+<text x="936" y="196" class="s" font-size="16" fill="$ink">with <tspan class="b">gzip</tspan>.</text>
+<g data-asset="zondicons:close" data-icon="wrong answer" data-size="24" transform="translate(1176 160) scale(1.2)" fill="$body"><path fill="$body" d="M10 8.586L2.929 1.515L1.515 2.929L8.586 10l-7.071 7.071l1.414 1.414L10 11.414l7.071 7.071l1.414-1.414L11.414 10l7.071-7.071l-1.414-1.414z"/></g>
+</g>
+
+<!-- lane 2: Muninn -->
+<rect x="500" y="260" width="740" height="160" rx="14" fill="$panel" stroke="$accent" stroke-width="2"/>
+<text x="524" y="292" class="b" font-size="18" fill="$accent">Muninn</text>
+<g><rect x="524" y="312" width="150" height="84" rx="10" fill="$bg" stroke="$line" stroke-width="1.5" stroke-dasharray="4 4"/><text x="542" y="346" class="b" font-size="18" fill="$muted">gzip</text><path d="M540 340H600" stroke="$accent" stroke-width="2.5"/><text x="542" y="376" class="s" font-size="14" fill="$accent">retired</text></g>
+<g><rect x="690" y="312" width="150" height="84" rx="10" fill="$bubble" stroke="$accent" stroke-width="2"/><text x="708" y="346" class="b" font-size="18" fill="$ink">zstd</text><text x="708" y="376" class="s" font-size="14" fill="$muted">Thursday</text></g>
+<path class="flow" d="M852 354H900" fill="none" stroke="$accent" stroke-width="2" stroke-dasharray="8 16"/>
+<path d="M896 346l10 8-10 8" fill="none" stroke="$accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="ans2">
+<rect x="916" y="312" width="300" height="84" rx="10" fill="$bubble" stroke="$accent" stroke-width="2"/>
+<text x="936" y="346" class="s" font-size="16" fill="$ink">Files are compressed</text>
+<text x="936" y="372" class="s" font-size="16" fill="$ink">with <tspan class="b">zstd</tspan>.</text>
+<g data-asset="zondicons:checkmark" data-icon="right answer" data-size="24" transform="translate(1176 342) scale(1.2)" fill="$accent"><path fill="$accent" d="m0 11l2-2l5 5L18 3l2 2L7 18z"/></g>
+</g>
+
+<!-- parcels: the cards each memory hands over -->
+<g transform="translate(586 166)"><rect class="a1" opacity="0" width="26" height="26" rx="6" fill="$body"/></g>
+<g transform="translate(752 166)"><rect class="a2" opacity="0" width="26" height="26" rx="6" fill="$body"/></g>
+<g transform="translate(752 342)"><rect class="b1" opacity="0" width="26" height="26" rx="6" fill="$accent"/></g>
+</g>
+</svg>

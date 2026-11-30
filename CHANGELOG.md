@@ -4,6 +4,25 @@ Names like v17 or v38 in these entries are test runs, numbered in the order they
 they are not releases. Releases are the numbered headings, such as 0.2.0. See
 [how to read the test names](docs/technical-overview.md#how-to-read-the-test-names).
 
+## 2.0.3 — 2026-11-30
+
+Documentation and identity only. The binary is 2.0.0's.
+
+- **A new logo.** The raven in a ring is replaced by a raven perched on a rune stick, drawn only
+  in straight cuts, in red ochre, raven ink and bone. `assets/brand/` holds the symbol and a cut
+  for 16 to 31 px, the lockups with the name in outlines, the favicon and app icons, the GitHub
+  avatar and social preview, `tokens.json` and a brand book. The old files in `assets/` and
+  `assets/motion/` stay where they were; the README no longer uses them.
+- **The README is written for people who use Claude Code or Codex without being programmers.**
+  The 2.0.2 header is replaced by one drawn with the new logo, and the README gains four drawn
+  scenes: the gzip and zstd example, what you get, how it works and how to install it. Its headings and first lines use the words people search
+  with, found in Google's suggestions, GitHub search and the pages that rank today.
+- **Install, setup, updating and the rules that block moved to
+  [docs/install.md](docs/install.md)**, with the speeds and what happens when Muninn breaks. The
+  old README anchors still lead to the matching sections.
+- **The plugin's description and keywords** in both plugin manifests and the marketplace use the
+  same search words as the README and the repository's description on GitHub.
+
 ## 2.0.2 — 2026-11-16
 
 Documentation only. The binary is 2.0.0's.
